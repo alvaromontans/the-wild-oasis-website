@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/final-6-after-server-actions/app/error.js"],"sourcesContent":["\"use client\";\n\nexport default function Error({ error, reset }) {\n  return (\n    <main className=\"flex justify-center items-center flex-col gap-6\">\n      <h1 className=\"text-3xl font-semibold\">Something went wrong!</h1>\n      <p className=\"text-lg\">{error.message}</p>\n\n      <button\n        className=\"inline-block bg-accent-500 text-primary-800 px-6 py-3 text-lg\"\n        onClick={reset}\n      >\n        Try again\n      </button>\n    </main>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;AAEe,SAAS,MAAM,EAAE,KAAK,EAAE,KAAK,EAAE;IAC5C,qBACE,6LAAC;QAAK,WAAU;;0BACd,6LAAC;gBAAG,WAAU;0BAAyB;;;;;;0BACvC,6LAAC;gBAAE,WAAU;0BAAW,MAAM,OAAO;;;;;;0BAErC,6LAAC;gBACC,WAAU;gBACV,SAAS;0BACV;;;;;;;;;;;;AAKP;KAdwB"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/final-6-after-server-actions/app/not-found.js"],"sourcesContent":["import Link from \"next/link\";\n\nfunction NotFound() {\n  return (\n    <main className=\"text-center space-y-6 mt-4\">\n      <h1 className=\"text-3xl font-semibold\">\n        This page could not be found :(\n      </h1>\n      <Link\n        href=\"/\"\n        className=\"inline-block bg-accent-500 text-primary-800 px-6 py-3 text-lg\"\n      >\n        Go back home\n      </Link>\n    </main>\n  );\n}\n\nexport default NotFound;\n"],"names":[],"mappings":";;;;;AAAA;;;AAEA,SAAS;IACP,qBACE,8OAAC;QAAK,WAAU;;0BACd,8OAAC;gBAAG,WAAU;0BAAyB;;;;;;0BAGvC,8OAAC,0LAAI;gBACH,MAAK;gBACL,WAAU;0BACX;;;;;;;;;;;;AAKP;uCAEe"}}]
+}
