@@ -18,7 +18,7 @@ const authConfig = {
         const existingGuest = await getGuest(user.email);
 
         if (!existingGuest)
-          await createGuest({ email: user.email, fullName: user.name });
+          await createGuest({ email: user.email, full_name: user.name });
 
         return true;
       } catch {
@@ -27,7 +27,7 @@ const authConfig = {
     },
     async session({ session, user }) {
       const guest = await getGuest(session.user.email);
-      session.user.guestId = guest.id;
+      session.user.guest_id = guest.id;
       return session;
     },
   },

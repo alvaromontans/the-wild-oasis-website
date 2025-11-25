@@ -3,7 +3,7 @@ import TextExpander from "@/app/_components/TextExpander";
 import { EyeSlashIcon, MapPinIcon, UsersIcon } from "@heroicons/react/24/solid";
 
 function Cabin({ cabin }) {
-  const { id, name, maxCapacity, regularPrice, discount, image, description } =
+  const { id, name, max_capacity, regular_price, discount, image, description } =
     cabin;
 
   return (
@@ -30,7 +30,7 @@ function Cabin({ cabin }) {
           <li className="flex gap-3 items-center">
             <UsersIcon className="h-5 w-5 text-primary-600" />
             <span className="text-lg">
-              For up to <span className="font-bold">{maxCapacity}</span> guests
+              For up to <span className="font-bold">{max_capacity}</span> guests
             </span>
           </li>
           <li className="flex gap-3 items-center">

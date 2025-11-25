@@ -79,11 +79,14 @@ module.exports = mod;
 
 __turbopack_context__.s([
     "supabase",
-    ()=>supabase
+    ()=>supabase,
+    "supabaseAdmin",
+    ()=>supabaseAdmin
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/@supabase/supabase-js/dist/module/index.js [app-rsc] (ecmascript) <locals>");
 ;
-const supabase = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(process.env.SUPABASE_URL, process.env.SUPABASE_KEY);
+const supabase = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(process.env.SUPABASE_URL, process.env.SUPABASE_ANON_KEY);
+const supabaseAdmin = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(process.env.SUPABASE_URL, process.env.SUPABASE_SERVICE_ROLE_KEY);
 }),
 "[project]/app/_lib/data-service.js [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -91,8 +94,8 @@ const supabase = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_module
 __turbopack_context__.s([
     "createGuest",
     ()=>createGuest,
-    "getBookedDatesByCabinId",
-    ()=>getBookedDatesByCabinId,
+    "getBookedDatesBycabin_id",
+    ()=>getBookedDatesBycabin_id,
     "getBooking",
     ()=>getBooking,
     "getBookings",
@@ -119,8 +122,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$j
 ;
 async function getCabin(id) {
     const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("*").eq("id", id).single();
-    // For testing
-    // await new Promise((res) => setTimeout(res, 2000));
     if (error) {
         console.error(error);
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$components$2f$navigation$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["notFound"])();
@@ -128,16 +129,14 @@ async function getCabin(id) {
     return data;
 }
 async function getCabinPrice(id) {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("regularPrice, discount").eq("id", id).single();
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("regular_price, discount").eq("id", id).single();
     if (error) {
         console.error(error);
     }
     return data;
 }
 const getCabins = async function() {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("id, name, maxCapacity, regularPrice, discount, image").order("name");
-    // For testing
-    // await new Promise((res) => setTimeout(res, 2000));
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("id, name, max_capacity, regular_price, discount, image").order("name");
     if (error) {
         console.error(error);
         throw new Error("Cabins could not be loaded");
@@ -157,21 +156,21 @@ async function getBooking(id) {
     }
     return data;
 }
-async function getBookings(guestId) {
+async function getBookings(guest_id) {
     const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("bookings")// We actually also need data on the cabins as well. But let's ONLY take the data that we actually need, in order to reduce downloaded data.
-    .select("id, created_at, startDate, endDate, numNights, numGuests, totalPrice, guestId, cabinId, cabins(name, image)").eq("guestId", guestId).order("startDate");
+    .select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guest_id).order("start_date");
     if (error) {
         console.error(error);
         throw new Error("Bookings could not get loaded");
     }
     return data;
 }
-async function getBookedDatesByCabinId(cabinId) {
+async function getBookedDatesBycabin_id(cabin_id) {
     let today = new Date();
     today.setUTCHours(0, 0, 0, 0);
     today = today.toISOString();
     // Getting all bookings
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("bookings").select("*").eq("cabinId", cabinId).or(`startDate.gte.${today},status.eq.checked-in`);
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("bookings").select("*").eq("cabin_id", cabin_id).or(`start_date.gte.${today},status.eq.checked-in`);
     if (error) {
         console.error(error);
         throw new Error("Bookings could not get loaded");
@@ -179,8 +178,8 @@ async function getBookedDatesByCabinId(cabinId) {
     // Converting to actual dates to be displayed in the date picker
     const bookedDates = data.map((booking)=>{
         return (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$eachDayOfInterval$2e$mjs__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["eachDayOfInterval"])({
-            start: new Date(booking.startDate),
-            end: new Date(booking.endDate)
+            start: new Date(booking.start_date),
+            end: new Date(booking.end_date)
         });
     }).flat();
     return bookedDates;
@@ -204,7 +203,7 @@ async function getCountries() {
     }
 }
 async function createGuest(newGuest) {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("guests").insert([
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("guests").insert([
         newGuest
     ]);
     if (error) {
@@ -212,69 +211,7 @@ async function createGuest(newGuest) {
         throw new Error("Guest could not be created");
     }
     return data;
-} /*
-export async function createBooking(newBooking) {
-  const { data, error } = await supabase
-    .from("bookings")
-    .insert([newBooking])
-    // So that the newly created object gets returned!
-    .select()
-    .single();
-
-  if (error) {
-    console.error(error);
-    throw new Error("Booking could not be created");
-  }
-
-  return data;
 }
-*/  /////////////
- // UPDATE
- /*
-// The updatedFields is an object which should ONLY contain the updated data
-export async function updateGuest(id, updatedFields) {
-  const { data, error } = await supabase
-    .from("guests")
-    .update(updatedFields)
-    .eq("id", id)
-    .select()
-    .single();
-
-  if (error) {
-    console.error(error);
-    throw new Error("Guest could not be updated");
-  }
-  return data;
-}
-
-export async function updateBooking(id, updatedFields) {
-  const { data, error } = await supabase
-    .from("bookings")
-    .update(updatedFields)
-    .eq("id", id)
-    .select()
-    .single();
-
-  if (error) {
-    console.error(error);
-    throw new Error("Booking could not be updated");
-  }
-  return data;
-}
-
-/////////////
-// DELETE
-
-export async function deleteBooking(id) {
-  const { data, error } = await supabase.from("bookings").delete().eq("id", id);
-
-  if (error) {
-    console.error(error);
-    throw new Error("Booking could not be deleted");
-  }
-  return data;
-}
-*/ 
 }),
 "[project]/app/_lib/auth.js [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -314,7 +251,7 @@ const authConfig = {
                 const existingGuest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getGuest"])(user.email);
                 if (!existingGuest) await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["createGuest"])({
                     email: user.email,
-                    fullName: user.name
+                    full_name: user.name
                 });
                 return true;
             } catch  {
@@ -323,7 +260,7 @@ const authConfig = {
         },
         async session ({ session, user }) {
             const guest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getGuest"])(session.user.email);
-            session.user.guestId = guest.id;
+            session.user.guest_id = guest.id;
             return session;
         }
     },

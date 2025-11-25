@@ -25,9 +25,9 @@ function DateSelector({ settings, cabin, bookedDates }) {
 
   const displayRange = isAlreadyBooked(range, bookedDates) ? {} : range;
 
-  const { regularPrice, discount } = cabin;
-  const numNights = differenceInDays(displayRange.to, displayRange.from);
-  const cabinPrice = numNights * (regularPrice - discount);
+  const { regular_price, discount } = cabin;
+  const num_nights = differenceInDays(displayRange.to, displayRange.from);
+  const cabinPrice = num_nights * (regular_price - discount);
 
   const { minBookingLength, maxBookingLength } = settings;
 
@@ -56,20 +56,20 @@ function DateSelector({ settings, cabin, bookedDates }) {
           <p className="flex gap-2 items-baseline">
             {discount > 0 ? (
               <>
-                <span className="text-2xl">${regularPrice - discount}</span>
+                <span className="text-2xl">${regular_price - discount}</span>
                 <span className="line-through font-semibold text-primary-700">
-                  ${regularPrice}
+                  ${regular_price}
                 </span>
               </>
             ) : (
-              <span className="text-2xl">${regularPrice}</span>
+              <span className="text-2xl">${regular_price}</span>
             )}
             <span className="">/night</span>
           </p>
-          {numNights ? (
+          {num_nights ? (
             <>
               <p className="bg-accent-600 px-3 py-2 text-2xl">
-                <span>&times;</span> <span>{numNights}</span>
+                <span>&times;</span> <span>{num_nights}</span>
               </p>
               <p>
                 <span className="text-lg font-bold uppercase">Total</span>{" "}

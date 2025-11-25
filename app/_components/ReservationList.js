@@ -8,14 +8,14 @@ import { useOptimistic } from "react";
 function ReservationList({ bookings }) {
   const [optimisticBookings, optimisticDelete] = useOptimistic(
     bookings,
-    (curBookings, bookingId) => {
-      return curBookings.filter((booking) => booking.id !== bookingId);
+    (curBookings, booking_id) => {
+      return curBookings.filter((booking) => booking.id !== booking_id);
     }
   );
 
-  async function handleDelete(bookingId) {
-    optimisticDelete(bookingId);
-    await deleteBooking(bookingId);
+  async function handleDelete(booking_id) {
+    optimisticDelete(booking_id);
+    await deleteBooking(booking_id);
   }
 
   return (

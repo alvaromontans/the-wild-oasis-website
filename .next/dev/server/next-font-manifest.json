@@ -1,6 +1,19 @@
 {
-  "app": {},
-  "appUsingSizeAdjust": false,
+  "app": {
+    "[project]/app/about/page": [
+      "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
+    ],
+    "[project]/app/cabins/page": [
+      "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
+    ],
+    "[project]/app/login/page": [
+      "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
+    ],
+    "[project]/app/page": [
+      "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
   "pages": {},
   "pagesUsingSizeAdjust": false
 }

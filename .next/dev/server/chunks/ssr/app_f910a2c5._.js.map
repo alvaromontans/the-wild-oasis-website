@@ -2,6 +2,6 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/final-6-after-server-actions/app/_components/Spinner.js"],"sourcesContent":["function Spinner() {\n  return <div className='spinner'></div>;\n}\n\nexport default Spinner;\n"],"names":[],"mappings":";;;;;;AAAA,SAAS;IACP,qBAAO,8OAAC;QAAI,WAAU;;;;;;AACxB;uCAEe"}},
-    {"offset": {"line": 24, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/final-6-after-server-actions/app/loading.js"],"sourcesContent":["import Spinner from \"@/app/_components/Spinner\";\n\nexport default function Loading() {\n  return <Spinner />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,8OAAC,wIAAO;;;;;AACjB"}}]
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/the-wild-oasis-website/app/_components/Spinner.js"],"sourcesContent":["function Spinner() {\n  return <div className='spinner'></div>;\n}\n\nexport default Spinner;\n"],"names":[],"mappings":";;;;;;AAAA,SAAS;IACP,qBAAO,8OAAC;QAAI,WAAU;;;;;;AACxB;uCAEe"}},
+    {"offset": {"line": 24, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/the-wild-oasis-website/app/loading.js"],"sourcesContent":["import Spinner from \"@/app/_components/Spinner\";\n\nexport default function Loading() {\n  return <Spinner />;\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBAAO,8OAAC,wIAAO;;;;;AACjB"}}]
 }

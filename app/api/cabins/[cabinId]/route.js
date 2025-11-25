@@ -1,12 +1,12 @@
-import { getBookedDatesByCabinId, getCabin } from "@/app/_lib/data-service";
+import { getBookedDatesBycabin_id, getCabin } from "@/app/_lib/data-service";
 
 export async function GET(request, { params }) {
-  const { cabinId } = params;
+  const { cabin_id } = params;
 
   try {
     const [cabin, bookedDates] = await Promise.all([
-      getCabin(cabinId),
-      getBookedDatesByCabinId(cabinId),
+      getCabin(cabin_id),
+      getBookedDatesBycabin_id(cabin_id),
     ]);
 
     return Response.json({ cabin, bookedDates });

@@ -7,7 +7,7 @@ import SubmitButton from "./SubmitButton";
 function UpdateProfileForm({ guest, children }) {
   const [count, setCount] = useState();
 
-  const { fullName, email, nationality, nationalID, countryFlag } = guest;
+  const { full_name, email, nationality, national_ID, country_flag } = guest;
 
   return (
     <form
@@ -18,8 +18,8 @@ function UpdateProfileForm({ guest, children }) {
         <label>Full name</label>
         <input
           disabled
-          defaultValue={fullName}
-          name="fullName"
+          defaultValue={full_name}
+          name="full_name"
           className="px-5 py-3 bg-primary-200 text-primary-800 w-full shadow-sm rounded-sm disabled:cursor-not-allowed disabled:bg-gray-600 disabled:text-gray-400"
         />
       </div>
@@ -38,7 +38,7 @@ function UpdateProfileForm({ guest, children }) {
         <div className="flex items-center justify-between">
           <label htmlFor="nationality">Where are you from?</label>
           <img
-            src={countryFlag}
+            src={country_flag}
             alt="Country flag"
             className="h-5 rounded-sm"
           />
@@ -48,10 +48,10 @@ function UpdateProfileForm({ guest, children }) {
       </div>
 
       <div className="space-y-2">
-        <label htmlFor="nationalID">National ID number</label>
+        <label htmlFor="national_ID">National ID number</label>
         <input
-          defaultValue={nationalID}
-          name="nationalID"
+          defaultValue={national_ID}
+          name="national_ID"
           className="px-5 py-3 bg-primary-200 text-primary-800 w-full shadow-sm rounded-sm"
         />
       </div>

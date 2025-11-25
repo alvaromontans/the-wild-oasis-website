@@ -1,5 +1,5 @@
 import { auth } from "../_lib/auth";
-import { getBookedDatesByCabinId, getSettings } from "../_lib/data-service";
+import { getBookedDatesBycabin_id, getSettings } from "../_lib/data-service";
 import DateSelector from "./DateSelector";
 import LoginMessage from "./LoginMessage";
 import ReservationForm from "./ReservationForm";
@@ -7,7 +7,7 @@ import ReservationForm from "./ReservationForm";
 async function Reservation({ cabin }) {
   const [settings, bookedDates] = await Promise.all([
     getSettings(),
-    getBookedDatesByCabinId(cabin.id),
+    getBookedDatesBycabin_id(cabin.id),
   ]);
   const session = await auth();
 

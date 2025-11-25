@@ -7,20 +7,20 @@ import SubmitButton from "./SubmitButton";
 
 function ReservationForm({ cabin, user }) {
   const { range, resetRange } = useReservation();
-  const { maxCapacity, regularPrice, discount, id } = cabin;
+  const { max_capacity, regular_price, discount, id } = cabin;
 
-  const startDate = range.from;
-  const endDate = range.to;
+  const start_date = range.from;
+  const end_date = range.to;
 
-  const numNights = differenceInDays(endDate, startDate);
-  const cabinPrice = numNights * (regularPrice - discount);
+  const num_nights = differenceInDays(end_date, start_date);
+  const cabinPrice = num_nights * (regular_price - discount);
 
   const bookingData = {
-    startDate,
-    endDate,
-    numNights,
+    start_date,
+    end_date,
+    num_nights,
     cabinPrice,
-    cabinId: id,
+    cabin_id: id,
   };
 
   const createBookingWithData = createBooking.bind(null, bookingData);
@@ -51,17 +51,17 @@ function ReservationForm({ cabin, user }) {
         className="bg-primary-900 py-10 px-16 text-lg flex gap-5 flex-col"
       >
         <div className="space-y-2">
-          <label htmlFor="numGuests">How many guests?</label>
+          <label htmlFor="num_guests">How many guests?</label>
           <select
-            name="numGuests"
-            id="numGuests"
+            name="num_guests"
+            id="num_guests"
             className="px-5 py-3 bg-primary-200 text-primary-800 w-full shadow-sm rounded-sm"
             required
           >
             <option value="" key="">
               Select number of guests...
             </option>
-            {Array.from({ length: maxCapacity }, (_, i) => i + 1).map((x) => (
+            {Array.from({ length: max_capacity }, (_, i) => i + 1).map((x) => (
               <option value={x} key={x}>
                 {x} {x === 1 ? "guest" : "guests"}
               </option>
@@ -82,7 +82,7 @@ function ReservationForm({ cabin, user }) {
         </div>
 
         <div className="flex justify-end items-center gap-6">
-          {!(startDate && endDate) ? (
+          {!(start_date && end_date) ? (
             <p className="text-primary-300 text-base">
               Start by selecting dates
             </p>
