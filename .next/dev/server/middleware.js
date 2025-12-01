@@ -4,7 +4,7 @@ R.c("server/chunks/node_modules_@auth_core_ca91cb68._.js")
 R.c("server/chunks/node_modules_jose_dist_webapi_aad497e4._.js")
 R.c("server/chunks/node_modules_@supabase_storage-js_dist_module_777ce9e2._.js")
 R.c("server/chunks/node_modules_@supabase_auth-js_dist_module_b73e6ca7._.js")
-R.c("server/chunks/node_modules_5fd2d18f._.js")
+R.c("server/chunks/node_modules_abcec271._.js")
 R.c("server/chunks/[root-of-the-server]__44d995cd._.js")
 R.m("[project]/node_modules/next/dist/esm/build/templates/middleware.js { INNER_MIDDLEWARE_MODULE => \"[project]/proxy.js [middleware] (ecmascript)\" } [middleware] (ecmascript)")
 module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/middleware.js { INNER_MIDDLEWARE_MODULE => \"[project]/proxy.js [middleware] (ecmascript)\" } [middleware] (ecmascript)").exports

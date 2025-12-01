@@ -6,7 +6,11 @@ import { supabase, supabaseAdmin } from "./supabase";
 // GET
 
 export async function getCabin(id) {
-  const { data, error } = await supabase
+  if (!id) {
+    throw new Error("No id provided to getCabin()");
+  }
+
+  const { data, error } = await supabaseAdmin
     .from("cabins")
     .select("*")
     .eq("id", id)
@@ -35,7 +39,7 @@ export async function getCabinPrice(id) {
 }
 
 export const getCabins = async function () {
-  const { data, error } = await supabase
+  const { data, error } = await supabaseAdmin
     .from("cabins")
     .select("id, name, max_capacity, regular_price, discount, image")
     .order("name");
@@ -51,7 +55,7 @@ export const getCabins = async function () {
 
 // Guests are uniquely identified by their email address
 export async function getGuest(email) {
-  const { data, error } = await supabase
+  const { data, error } = await supabaseAdmin
     .from("guests")
     .select("*")
     .eq("email", email)
@@ -77,9 +81,12 @@ export async function getBooking(id) {
 }
 
 export async function getBookings(guest_id) {
-  const { data, error, count } = await supabase
+  if (!guest_id) {
+    throw new Error("No guest_id provided to getBookings()");
+  }
+
+  const { data, error, count } = await supabaseAdmin
     .from("bookings")
-    // We actually also need data on the cabins as well. But let's ONLY take the data that we actually need, in order to reduce downloaded data.
     .select(
       "id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)"
     )
@@ -125,9 +132,7 @@ export async function getBookedDatesBycabin_id(cabin_id) {
 }
 
 export async function getSettings() {
-  const { data, error } = await supabase.from("settings").select("*").single();
-
-  // await new Promise((res) => setTimeout(res, 5000));
+  const { data, error } = await supabaseAdmin.from("settings").select("*").single();
 
   if (error) {
     console.error(error);

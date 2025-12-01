@@ -1,0 +1,20 @@
+{
+  "node": {
+    "0085db6fe1330199df81bd3ae2c3e4982db9c4feab": {
+      "workers": {
+        "app/account/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "signOutAction",
+          "filename": "app/_lib/actions.js"
+        }
+      },
+      "layer": {
+        "app/account/page": "action-browser"
+      },
+      "exportedName": "signOutAction",
+      "filename": "app/_lib/actions.js"
+    }
+  },
+  "edge": {}
+}

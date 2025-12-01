@@ -9,28 +9,50 @@ const authConfig = {
       clientSecret: process.env.AUTH_GOOGLE_SECRET,
     }),
   ],
+
   callbacks: {
-    authorized({ auth, request }) {
+    authorized({ auth }) {
       return !!auth?.user;
     },
-    async signIn({ user, account, profile }) {
-      try {
-        const existingGuest = await getGuest(user.email);
 
-        if (!existingGuest)
-          await createGuest({ email: user.email, full_name: user.name });
+    async signIn({ user }) {
+      try {
+        let existingGuest = await getGuest(user.email);
+
+        if (!existingGuest) {
+          await createGuest({
+            email: user.email,
+            full_name: user.name,
+          });
+
+          existingGuest = await getGuest(user.email);
+        }
 
         return true;
-      } catch {
+      } catch (e) {
+        console.error("signIn error:", e);
         return false;
       }
     },
-    async session({ session, user }) {
+
+    async jwt({ token, user }) {
+      if (user) {
+        const guest = await getGuest(user.email);
+        token.guestId = guest?.id;
+      }
+      return token;
+    }
+    ,
+
+    async session({ session }) {
       const guest = await getGuest(session.user.email);
-      session.user.guest_id = guest.id;
+
+      session.user.guestId = guest?.id ?? null;
+
       return session;
-    },
+    }
   },
+
   pages: {
     signIn: "/login",
   },

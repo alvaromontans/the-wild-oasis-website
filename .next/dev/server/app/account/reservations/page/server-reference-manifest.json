@@ -1,0 +1,35 @@
+{
+  "node": {
+    "0085db6fe1330199df81bd3ae2c3e4982db9c4feab": {
+      "workers": {
+        "app/account/reservations/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/reservations/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "signOutAction",
+          "filename": "app/_lib/actions.js"
+        }
+      },
+      "layer": {
+        "app/account/reservations/page": "action-browser"
+      },
+      "exportedName": "signOutAction",
+      "filename": "app/_lib/actions.js"
+    },
+    "40327819ffa025a617545c95c9b5cc503de7ff4a1e": {
+      "workers": {
+        "app/account/reservations/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/reservations/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "deleteBooking",
+          "filename": "app/_lib/actions.js"
+        }
+      },
+      "layer": {
+        "app/account/reservations/page": "action-browser"
+      },
+      "exportedName": "deleteBooking",
+      "filename": "app/_lib/actions.js"
+    }
+  },
+  "edge": {}
+}

@@ -1,0 +1,35 @@
+{
+  "node": {
+    "0085db6fe1330199df81bd3ae2c3e4982db9c4feab": {
+      "workers": {
+        "app/account/profile/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "signOutAction",
+          "filename": "app/_lib/actions.js"
+        }
+      },
+      "layer": {
+        "app/account/profile/page": "action-browser"
+      },
+      "exportedName": "signOutAction",
+      "filename": "app/_lib/actions.js"
+    },
+    "405a319a024fa53e6ff2462e295a51a1430d686af7": {
+      "workers": {
+        "app/account/profile/page": {
+          "moduleId": "[project]/.next-internal/server/app/account/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "updateGuest",
+          "filename": "app/_lib/actions.js"
+        }
+      },
+      "layer": {
+        "app/account/profile/page": "action-browser"
+      },
+      "exportedName": "updateGuest",
+      "filename": "app/_lib/actions.js"
+    }
+  },
+  "edge": {}
+}

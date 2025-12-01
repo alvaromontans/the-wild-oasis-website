@@ -100,7 +100,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$j
 ;
 ;
 async function getCabin(id) {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("*").eq("id", id).single();
+    if (!id) {
+        throw new Error("No id provided to getCabin()");
+    }
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("cabins").select("*").eq("id", id).single();
     if (error) {
         console.error(error);
         (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$components$2f$navigation$2e$react$2d$server$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["notFound"])();
@@ -115,7 +118,7 @@ async function getCabinPrice(id) {
     return data;
 }
 const getCabins = async function() {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabase"].from("cabins").select("id, name, max_capacity, regular_price, discount, image").order("name");
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("cabins").select("id, name, max_capacity, regular_price, discount, image").order("name");
     if (error) {
         console.error(error);
         throw new Error("Cabins could not be loaded");
@@ -123,7 +126,7 @@ const getCabins = async function() {
     return data;
 };
 async function getGuest(email) {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabase"].from("guests").select("*").eq("email", email).single();
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("guests").select("*").eq("email", email).single();
     // No error here! We handle the possibility of no guest in the sign in callback
     return data;
 }
@@ -136,8 +139,10 @@ async function getBooking(id) {
     return data;
 }
 async function getBookings(guest_id) {
-    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabase"].from("bookings")// We actually also need data on the cabins as well. But let's ONLY take the data that we actually need, in order to reduce downloaded data.
-    .select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guest_id).order("start_date");
+    if (!guest_id) {
+        throw new Error("No guest_id provided to getBookings()");
+    }
+    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guest_id).order("start_date");
     if (error) {
         console.error(error);
         throw new Error("Bookings could not get loaded");
@@ -164,8 +169,7 @@ async function getBookedDatesBycabin_id(cabin_id) {
     return bookedDates;
 }
 async function getSettings() {
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabase"].from("settings").select("*").single();
-    // await new Promise((res) => setTimeout(res, 5000));
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("settings").select("*").single();
     if (error) {
         console.error(error);
         throw new Error("Settings could not be loaded");
@@ -222,24 +226,35 @@ const authConfig = {
         })
     ],
     callbacks: {
-        authorized ({ auth, request }) {
+        authorized ({ auth }) {
             return !!auth?.user;
         },
-        async signIn ({ user, account, profile }) {
+        async signIn ({ user }) {
             try {
-                const existingGuest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["getGuest"])(user.email);
-                if (!existingGuest) await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["createGuest"])({
-                    email: user.email,
-                    full_name: user.name
-                });
+                let existingGuest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["getGuest"])(user.email);
+                if (!existingGuest) {
+                    await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["createGuest"])({
+                        email: user.email,
+                        full_name: user.name
+                    });
+                    existingGuest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["getGuest"])(user.email);
+                }
                 return true;
-            } catch  {
+            } catch (e) {
+                console.error("signIn error:", e);
                 return false;
             }
         },
-        async session ({ session, user }) {
+        async jwt ({ token, user }) {
+            if (user) {
+                const guest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["getGuest"])(user.email);
+                token.guestId = guest?.id;
+            }
+            return token;
+        },
+        async session ({ session }) {
             const guest = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["getGuest"])(session.user.email);
-            session.user.guest_id = guest.id;
+            session.user.guestId = guest?.id ?? null;
             return session;
         }
     },
@@ -252,13 +267,7 @@ const { auth, signIn, signOut, handlers: { GET, POST } } = (0, __TURBOPACK__impo
 "[project]/proxy.js [middleware] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
-/*import { NextResponse } from "next/server";
-
-export function middleware(request) {
-  console.log(request);
-
-  return NextResponse.redirect(new URL("/about", request.url));
-}*/ __turbopack_context__.s([
+__turbopack_context__.s([
     "config",
     ()=>config,
     "proxy",

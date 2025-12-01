@@ -21,7 +21,7 @@ export async function updateGuest(formData) {
   const { data, error } = await supabaseAdmin
     .from("guests")
     .update(updateData)
-    .eq("id", session.user.guest_id);
+    .eq("id", session.user.guestId);
 
   if (error) throw new Error("Guest could not be updated");
 

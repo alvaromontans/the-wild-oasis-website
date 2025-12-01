@@ -1,11 +1,1 @@
-{
-  "version": 4,
-  "routes": {},
-  "dynamicRoutes": {},
-  "notFoundRoutes": [],
-  "preview": {
-    "previewModeId": "33dd3f9302ce901da16389c6699b6a91",
-    "previewModeSigningKey": "0952b0d32c6f44843e61028fa5df4e3bd89238808a1bb1dc956ef098a31a0cf4",
-    "previewModeEncryptionKey": "124ac21ff5e679352f11e5b391d8b0d8f6a93d5d074ccb44f9f462c48586741d"
-  }
-}
+{"version":4,"routes":{"/cabins/65":{},"/cabins/66":{},"/cabins/67":{},"/cabins/68":{},"/cabins/69":{},"/cabins/70":{},"/cabins/71":{},"/cabins/72":{}},"dynamicRoutes":{"/cabins/[cabinId]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/cabins/[cabinId]","routeRegex":"^\\/cabins\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"aa8635e91293b6f0eae907edc652a737","previewModeSigningKey":"c680e3bf62cf90e57d3f468fb3989dca68828d87359f279071cf1344a48a729b","previewModeEncryptionKey":"ecc61d7ee87eb17e38bd05b001a846da6b03fe8833dee4cd2b6e574f7658903e"}}

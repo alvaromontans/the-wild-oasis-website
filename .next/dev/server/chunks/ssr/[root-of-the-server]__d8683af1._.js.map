@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 38, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/the-wild-oasis-website/app/account/page.js"],"sourcesContent":["import { auth } from \"../_lib/auth\";\n\nexport const metadata = {\n  title: \"Guest area\",\n};\n\nexport default async function Page() {\n  const session = await auth();\n\n  const firstName = session.user.name.split(\" \").at(0);\n\n  return (\n    <h2 className=\"font-semibold text-2xl text-accent-400 mb-7\">\n      Welcome, {firstName}\n    </h2>\n  );\n}\n"],"names":[],"mappings":";;;;;;;AAAA;;;AAEO,MAAM,WAAW;IACtB,OAAO;AACT;AAEe,eAAe;IAC5B,MAAM,UAAU,MAAM,IAAA,2HAAI;IAE1B,MAAM,YAAY,QAAQ,IAAI,CAAC,IAAI,CAAC,KAAK,CAAC,KAAK,EAAE,CAAC;IAElD,qBACE,8OAAC;QAAG,WAAU;;YAA8C;YAChD;;;;;;;AAGhB"}}]
+}
