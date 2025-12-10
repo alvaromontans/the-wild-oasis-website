@@ -138,6 +138,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$isSameDay$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/date-fns/isSameDay.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$isWithinInterval$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/date-fns/isWithinInterval.mjs [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$day$2d$picker$2f$dist$2f$esm$2f$DayPicker$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-day-picker/dist/esm/DayPicker.js [app-client] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$day$2d$picker$2f$dist$2f$esm$2f$helpers$2f$getDefaultClassNames$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/react-day-picker/dist/esm/helpers/getDefaultClassNames.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_components$2f$ReservationContext$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/app/_components/ReservationContext.js [app-client] (ecmascript)");
 ;
 var _s = __turbopack_context__.k.signature();
@@ -145,6 +146,7 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 ;
+const defaultClassNames = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$day$2d$picker$2f$dist$2f$esm$2f$helpers$2f$getDefaultClassNames$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getDefaultClassNames"])();
 ;
 function isAlreadyBooked(range, datesArr) {
     return range.from && range.to && datesArr.some((date)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$isWithinInterval$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["isWithinInterval"])(date, {
@@ -164,21 +166,25 @@ function DateSelector({ settings, cabin, bookedDates }) {
         className: "flex flex-col justify-between",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$day$2d$picker$2f$dist$2f$esm$2f$DayPicker$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["DayPicker"], {
-                className: "pt-12 place-self-center",
+                classNames: {
+                    range_start: `bg-accent-500`
+                },
                 mode: "range",
                 onSelect: setRange,
                 selected: displayRange,
                 min: minBookingLength + 1,
                 max: maxBookingLength,
-                fromMonth: new Date(),
-                fromDate: new Date(),
-                toYear: new Date().getFullYear() + 5,
+                startMonth: new Date(),
+                hidden: {
+                    before: new Date()
+                },
+                endMonth: new Date(new Date().getFullYear() + 5, 11, 31),
                 captionLayout: "dropdown",
                 numberOfMonths: 2,
                 disabled: (curDate)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$isPast$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["isPast"])(curDate) || bookedDates.some((date)=>(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$isSameDay$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["isSameDay"])(date, curDate))
             }, void 0, false, {
                 fileName: "[project]/app/_components/DateSelector.js",
-                lineNumber: 36,
+                lineNumber: 39,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -200,7 +206,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/_components/DateSelector.js",
-                                                lineNumber: 59,
+                                                lineNumber: 66,
                                                 columnNumber: 17
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -211,7 +217,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/_components/DateSelector.js",
-                                                lineNumber: 60,
+                                                lineNumber: 67,
                                                 columnNumber: 17
                                             }, this)
                                         ]
@@ -223,7 +229,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/DateSelector.js",
-                                        lineNumber: 65,
+                                        lineNumber: 72,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -231,13 +237,13 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                         children: "/night"
                                     }, void 0, false, {
                                         fileName: "[project]/app/_components/DateSelector.js",
-                                        lineNumber: 67,
+                                        lineNumber: 74,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/_components/DateSelector.js",
-                                lineNumber: 56,
+                                lineNumber: 63,
                                 columnNumber: 11
                             }, this),
                             num_nights ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -249,7 +255,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                                 children: "×"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/DateSelector.js",
-                                                lineNumber: 72,
+                                                lineNumber: 79,
                                                 columnNumber: 17
                                             }, this),
                                             " ",
@@ -257,13 +263,13 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                                 children: num_nights
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/DateSelector.js",
-                                                lineNumber: 72,
+                                                lineNumber: 79,
                                                 columnNumber: 38
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/DateSelector.js",
-                                        lineNumber: 71,
+                                        lineNumber: 78,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -273,7 +279,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                                 children: "Total"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/DateSelector.js",
-                                                lineNumber: 75,
+                                                lineNumber: 82,
                                                 columnNumber: 17
                                             }, this),
                                             " ",
@@ -285,13 +291,13 @@ function DateSelector({ settings, cabin, bookedDates }) {
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/app/_components/DateSelector.js",
-                                                lineNumber: 76,
+                                                lineNumber: 83,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/DateSelector.js",
-                                        lineNumber: 74,
+                                        lineNumber: 81,
                                         columnNumber: 15
                                     }, this)
                                 ]
@@ -299,7 +305,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/_components/DateSelector.js",
-                        lineNumber: 55,
+                        lineNumber: 62,
                         columnNumber: 9
                     }, this),
                     range.from || range.to ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -308,19 +314,19 @@ function DateSelector({ settings, cabin, bookedDates }) {
                         children: "Clear"
                     }, void 0, false, {
                         fileName: "[project]/app/_components/DateSelector.js",
-                        lineNumber: 83,
+                        lineNumber: 90,
                         columnNumber: 11
                     }, this) : null
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/_components/DateSelector.js",
-                lineNumber: 54,
+                lineNumber: 61,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/app/_components/DateSelector.js",
-        lineNumber: 35,
+        lineNumber: 38,
         columnNumber: 5
     }, this);
 }

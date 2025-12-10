@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* ---------- THEME COLORS ---------- */
 @theme {
   --color-primary-50: #e1e8ef;
   --color-primary-100: #d4dee7;
@@ -26,6 +27,7 @@
   --color-accent-950: #382814;
 }
 
+/* ---------- COMPONENTS (spinners) ---------- */
 @layer components {
   .spinner {
     margin: 3.2rem auto 1.6rem;
@@ -47,6 +49,17 @@
     animation: rotate 1s infinite linear;
   }
 
+  .rdp-day_button {
+    display: inline-block !important;
+    line-height: 50% !important;
+  }
+
+  .rdp-range_middle .rdp-day_button {
+    color: theme("colors.primary.900") !important;
+  }
+
+  /* day_button: `inline-block leading-[50%]`*/
+
   @keyframes rotate {
     to {
       transform: rotate(1turn);
@@ -54,11 +67,12 @@
   }
 }
 
-/* For data picker */
-
-.rdp {
-  --rdp-cell-size: 32px !important;
-  --rdp-accent-color: theme("colors.accent.500") !important;
-  --rdp-background-color: theme("colors.accent.600") !important;
-  margin: 0 !important;
+/* ---------- DAY PICKER OVERRIDES ---------- */
+@layer base {
+  .rdp-root {
+    --rdp-cell-size: 34px;
+    --rdp-accent-color: theme("colors.accent.500") !important;
+    --rdp-accent-background-color: theme("colors.accent.600");
+    margin: 0;
+  }
 }

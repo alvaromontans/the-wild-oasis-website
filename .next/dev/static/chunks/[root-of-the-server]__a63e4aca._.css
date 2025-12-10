@@ -407,6 +407,13 @@
   [hidden]:where(:not([hidden="until-found"])) {
     display: none !important;
   }
+
+  .rdp-root {
+    --rdp-cell-size: 34px;
+    --rdp-accent-background-color: #b78343;
+    margin: 0;
+    --rdp-accent-color: #c69963 !important;
+  }
 }
 
 @layer components {
@@ -430,6 +437,15 @@
     animation: 1s linear infinite rotate;
   }
 
+  .rdp-day_button {
+    line-height: 50% !important;
+    display: inline-block !important;
+  }
+
+  .rdp-range_middle .rdp-day_button {
+    color: #1b2631 !important;
+  }
+
   @keyframes rotate {
     to {
       transform: rotate(1turn);
@@ -438,6 +454,10 @@
 }
 
 @layer utilities {
+  .absolute {
+    position: absolute;
+  }
+
   .fixed {
     position: fixed;
   }
@@ -446,12 +466,20 @@
     position: relative;
   }
 
+  .inset-0 {
+    inset: calc(var(--spacing) * 0);
+  }
+
   .bottom-6 {
     bottom: calc(var(--spacing) * 6);
   }
 
   .left-1\/2 {
     left: 50%;
+  }
+
+  .-z-10 {
+    z-index: calc(10 * -1);
   }
 
   .z-10 {
@@ -466,8 +494,16 @@
     grid-column: span 3 / span 3;
   }
 
+  .mx-\[6\%\] {
+    margin-inline: 6%;
+  }
+
   .mx-auto {
     margin-inline: auto;
+  }
+
+  .my-\[8\%\] {
+    margin-block: 8%;
   }
 
   .mt-1 {
@@ -743,10 +779,6 @@
     row-gap: calc(var(--spacing) * 32);
   }
 
-  .place-self-center {
-    place-self: center;
-  }
-
   .self-center {
     align-self: center;
   }
@@ -930,10 +962,6 @@
 
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
-  }
-
-  .pt-12 {
-    padding-top: calc(var(--spacing) * 12);
   }
 
   .pb-1 {
@@ -1248,13 +1276,6 @@
       gap: calc(var(--spacing) * 14);
     }
   }
-}
-
-.rdp {
-  --rdp-cell-size: 32px !important;
-  --rdp-accent-color: #c69963 !important;
-  --rdp-background-color: #b78343 !important;
-  margin: 0 !important;
 }
 
 @property --tw-translate-x {

@@ -1,260 +1,2790 @@
-[00:00:04.467] Server  LOG      ✓ Ready in 3.6s
-[00:00:07.591] Server  LOG      ○ Compiling /cabins/[cabinId] ...
-[00:00:11.776] Server  LOG     CABIN ID: "65"
-[00:00:11.777] Server  LOG     GET CABIN ID: "65"
-[00:00:11.873] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:00:11.874] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:00:11.881] Server  WARN    Error: Route "/cabins/[cabinId]" used `params.cabinId`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:00:11.883] Server  LOG     GET CABIN ID: undefined
-[00:00:11.898] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__8393f5b7._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:00:11.900] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:00:11.902] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:00:11.907] Server  ERROR    ⨯ Error: No id provided to getCabin()
-[00:00:12.114] Server  WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:00:14.996] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:00:50.835] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:01:26.323] Server  LOG     CABIN ID: "65"
-[00:01:26.324] Server  LOG     GET CABIN ID: "65"
-[00:01:26.492] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.554] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.556] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\client\lib\console.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.557] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-file.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.559] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-exit.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.564] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-dim.external.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.569] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.571] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.573] Server  WARN    Error: Route "/cabins/[cabinId]" used `...params` or similar expression. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:01:26.573] Server  LOG     GENERATE METADATA PARAMS: {}
-[00:01:26.590] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.592] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.594] Server  WARN    Error: Route "/cabins/[cabinId]" used `params.cabinId`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:01:26.595] Server  LOG     GET CABIN ID: undefined
-[00:01:26.631] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__8393f5b7._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.632] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.633] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:01:26.637] Server  ERROR    ⨯ Error: No id provided to getCabin()
-[00:01:27.991] Browser ERROR   uncaughtError: Error: Switched to client rendering because the server rendering errored:
+[00:00:04.657] Server  LOG      ✓ Ready in 3.7s
+[00:00:08.066] Server  LOG      ○ Compiling /about ...
+[00:00:15.317] Browser ERROR   uncaughtError: Error: supabaseUrl is required.
+[00:00:55.056] Browser ERROR   uncaughtError: Error: supabaseUrl is required.
+[00:04:29.542] Server  LOG      ✓ Compiled in 2.4s
+[00:04:29.570] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:29.612] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:29.628] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:04:29.791] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:05:14.286] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
 
-No id provided to getCabin()
-[00:01:27.991] Browser ERROR   uncaughtError: Error: Switched to client rendering because the server rendering errored:
 
-No id provided to getCabin()
-[00:02:51.009] Server  LOG      ✓ Compiled in 363ms
-[00:02:51.952] Server  LOG     CABIN ID: "65"
-[00:02:51.953] Server  LOG     GET CABIN ID: "65"
-[00:02:52.029] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.095] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.101] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\client\lib\console.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.102] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-file.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.103] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-exit.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.110] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-dim.external.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.115] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.117] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:02:52.119] Server  WARN    Error: Route "/cabins/[cabinId]" used `...params` or similar expression. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:02:52.120] Server  LOG     GENERATE METADATA PARAMS: {}
-[00:02:52.140] Server  LOG     GET CABIN ID: "65"
-[00:02:52.231] Server  LOG     CABIN NAME: "001"
-[00:02:52.238] Server  LOG     CABIN NAME: "001"
-[00:02:52.245] Server  LOG     CABIN NAME: "001"
-[00:02:52.250] Server  LOG     CABIN NAME: "001"
-[00:02:52.253] Server  LOG     CABIN NAME: "001"
-[00:02:52.260] Server  LOG     CABIN NAME: "001"
-[00:03:27.324] Server  LOG      ✓ Compiled in 135ms
-[00:03:27.824] Server  LOG     CABIN ID: "65"
-[00:03:27.825] Server  LOG     GET CABIN ID: "65"
-[00:03:27.925] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:03:27.927] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:03:27.929] Server  WARN    Error: Route "/cabins/[cabinId]" used `params.cabinId`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:03:27.932] Server  LOG     GENERATE METADATA CABINID: undefined
-[00:03:27.934] Server  LOG     GET CABIN ID: "65"
-[00:03:28.013] Server  LOG     CABIN NAME: "001"
-[00:03:28.015] Server  LOG     CABIN NAME: "001"
-[00:03:28.017] Server  LOG     CABIN NAME: "001"
-[00:03:28.024] Server  LOG     CABIN NAME: "001"
-[00:03:28.027] Server  LOG     CABIN NAME: "001"
-[00:03:28.028] Server  LOG     CABIN NAME: "001"
-[00:04:02.102] Server  LOG      ✓ Compiled in 206ms
-[00:04:02.879] Server  LOG     CABIN ID: "65"
-[00:04:02.879] Server  LOG     GET CABIN ID: "65"
-[00:04:02.977] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:02.978] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:02.980] Server  WARN    Error: Route "/cabins/[cabinId]" used `params.cabinId`. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:04:02.980] Server  LOG     GENERATE METADATA CABINID: undefined
-[00:04:02.983] Server  LOG     GET CABIN ID: "65"
-[00:04:03.025] Server  LOG     CABIN NAME: "001"
-[00:04:03.026] Server  LOG     CABIN NAME: "001"
-[00:04:03.026] Server  LOG     CABIN NAME: "001"
-[00:04:03.027] Server  LOG     CABIN NAME: "001"
-[00:04:03.028] Server  LOG     CABIN NAME: "001"
-[00:04:03.029] Server  LOG     CABIN NAME: "001"
-[00:04:51.246] Server  LOG      ✓ Compiled in 348ms
-[00:04:52.190] Server  LOG     CABIN ID: "65"
-[00:04:52.191] Server  LOG     GET CABIN ID: "65"
-[00:04:52.254] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.327] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.332] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\client\lib\console.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.334] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-file.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.335] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-exit.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.340] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-dim.external.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.375] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.377] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:04:52.381] Server  WARN    Error: Route "/cabins/[cabinId]" used `...params` or similar expression. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:04:52.381] Server  LOG     GENERATE METADATA PARAMS: {}
-[00:04:52.384] Server  LOG     GENERATE METADATA cabinId: "65"
-[00:04:52.384] Server  LOG     GET CABIN ID: "65"
-[00:04:52.444] Server  LOG     CABIN NAME: "001"
-[00:04:52.444] Server  LOG     CABIN NAME: "001"
-[00:04:52.445] Server  LOG     CABIN NAME: "001"
-[00:04:52.445] Server  LOG     CABIN NAME: "001"
-[00:04:52.447] Server  LOG     CABIN NAME: "001"
-[00:04:52.447] Server  LOG     CABIN NAME: "001"
-[00:05:14.706] Server  LOG     CABIN ID: "65"
-[00:05:14.707] Server  LOG     GET CABIN ID: "65"
-[00:05:14.772] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.795] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_473cc24e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.799] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\client\lib\console.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.802] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-file.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.803] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-exit.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.805] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\node-environment-extensions\console-dim.external.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.809] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.810] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\[root-of-the-server]__33db8b9e._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:05:14.812] Server  WARN    Error: Route "/cabins/[cabinId]" used `...params` or similar expression. `params` is a Promise and must be unwrapped with `await` or `React.use()` before accessing its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
-[00:05:14.812] Server  LOG     GENERATE METADATA PARAMS: {}
-[00:05:14.815] Server  LOG     GENERATE METADATA cabinId: "65"
-[00:05:14.817] Server  LOG     GET CABIN ID: "65"
-[00:05:14.989] Server  WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:05:15.284] Server  LOG     CABIN NAME: "001"
-[00:05:15.285] Server  LOG     CABIN NAME: "001"
-[00:05:15.285] Server  LOG     CABIN NAME: "001"
-[00:05:15.286] Server  LOG     CABIN NAME: "001"
-[00:05:15.286] Server  LOG     CABIN NAME: "001"
-[00:05:15.287] Server  LOG     CABIN NAME: "001"
-[00:05:17.251] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:05:17.972] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:05:51.516] Server  LOG      ✓ Compiled in 359ms
-[00:05:52.087] Server  LOG     CABIN ID: "65"
-[00:05:52.088] Server  LOG     GET CABIN ID: "65"
-[00:05:52.113] Server  LOG     GET CABIN ID: "65"
-[00:05:57.319] Server  LOG     CABIN ID: "65"
-[00:05:57.319] Server  LOG     GET CABIN ID: "65"
-[00:05:57.337] Server  LOG     GET CABIN ID: "65"
-[00:05:57.493] Server  WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:05:59.392] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:05:59.555] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:09:10.880] Server  LOG      ✓ Compiled in 527ms
-[00:09:11.950] Server  LOG     GET CABIN ID: "65"
-[00:09:12.033] Server  LOG     GET CABIN ID: "65"
-[00:09:39.055] Server  LOG      ✓ Compiled in 38ms
-[00:09:51.029] Server  LOG      ○ Compiling /account ...
-[00:14:52.288] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\_591e1be4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.309] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.421] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_next_dist_54a2c6d5._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.432] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.438] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.446] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.447] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.449] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.452] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:14:52.457] Server  ERROR    ⨯ Error: Please provide a valid national ID
-[00:15:47.134] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\_591e1be4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.164] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.165] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_next_dist_54a2c6d5._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.167] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.168] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.168] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.169] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.170] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.171] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:15:47.171] Server  ERROR    ⨯ Error: Guest could not be updated
-[00:18:02.757] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\_591e1be4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.762] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.763] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_next_dist_54a2c6d5._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.764] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.765] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.766] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.767] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.769] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.769] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:18:02.770] Server  ERROR    ⨯ Error: Guest could not be updated
-[00:19:09.029] Server  WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:19:11.048] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:19:11.048] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:19:21.185] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\_591e1be4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.190] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.191] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_next_dist_54a2c6d5._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.192] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.193] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.193] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.194] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.195] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.196] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
-[00:19:21.197] Server  ERROR    ⨯ Error: Guest could not be updated
-[00:20:23.529] Server  LOG      ✓ Compiled in 2.9s
-[00:20:23.765] Server  WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:20:27.924] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:20:27.924] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:25:12.167] Server  LOG      ✓ Compiled in 657ms
-[00:25:15.711] Server  LOG     Spain
-[00:25:18.587] Server  WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:25:18.775] Server  LOG     Spain
-[00:25:19.358] Server  LOG     Spain
-[00:25:22.172] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" is using quality "100" which is not configured in images.qualities [75]. Please update your config to [100, 75].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:25:22.173] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
-Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
-[00:25:37.684] Server  LOG      ✓ Compiled in 201ms
-[00:25:49.299] Server  LOG      ○ Compiling /cabins ...
-[00:25:51.945] Server  LOG     SESSION IN CABIN LIST: {}
-[00:25:51.975] Server  LOG     SESSION IN CABIN LIST: {}
-[00:25:51.991] Server  LOG     SESSION IN CABIN LIST: {}
-[00:25:52.049] Server  LOG     SESSION IN CABIN LIST: {}
-[00:25:52.087] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
-[00:25:52.171] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
-[00:25:52.218] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
-[00:25:52.282] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
-[00:25:53.058] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:53.676] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-002.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:53.676] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-006.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:53.676] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-003.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:53.676] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-004.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:53.894] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-007.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:53.894] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-005.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:25:54.033] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-008.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
-[00:26:00.896] Browser WARN    Image with src "/_next/static/media/bg.6688353e.png" is using quality "80" which is not configured in images.qualities [75]. Please update your config to [75, 80].
-Read more: https://nextjs.org/docs/messages/next-image-unconfigured-qualities
-[00:26:01.025] Browser WARN    Image with src "/_next/static/media/bg.6688353e.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
-[00:26:03.261] Server  LOG     SESSION IN CABIN LIST: null
-[00:26:03.431] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
-[00:54:07.325] Server  LOG      ○ Compiling /login ...
-[00:55:34.262] Server  LOG      ✓ Compiled in 354ms
-[00:55:45.876] Server  LOG      ✓ Compiled in 238ms
-[00:55:46.987] Browser ERROR   ./app/_components/UpdateProfileForm.js:46:13
-Parsing ecmascript source code failed
-  44 |               className="h-5 rounded-sm"
-  45 |             />
-> 46 |           ) : null}
-     |             ^
-  47 |         </div>
-  48 |
-  49 |         {children}
-
-Expected '</', got ':'
 
 Import trace:
   Server Component:
-    ./app/_components/UpdateProfileForm.js
-    ./app/account/profile/page.js
-[00:56:11.075] Server  LOG      ✓ Compiled in 136ms
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.292] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.300] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.304] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.784] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.788] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.793] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.800] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.810] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.818] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.823] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.832] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.843] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.851] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.863] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.889] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.901] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.909] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.919] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.935] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.940] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.951] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:14.978] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:15.006] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:15.017] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:15.024] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:15.035] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:15.041] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:05:15.053] Server  LOG      ✓ Compiled in 1471ms
+[00:05:16.309] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:16.309] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:36.315] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:05:36.316] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:02.237] Server  LOG      ✓ Compiled in 498ms
+[00:06:05.330] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Header`.
+[00:06:06.317] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Header`.
+[00:06:12.650] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.652] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.656] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.657] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.662] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.665] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.667] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.669] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.672] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.674] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.678] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.681] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.685] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.687] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.690] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.695] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.701] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.703] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.706] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.710] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.715] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.719] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.723] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.727] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.732] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.734] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.739] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:12.741] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:06:13.309] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:13.310] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve './HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from './HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:06:21.633] Server  LOG      ✓ Compiled in 1328ms
+[00:06:23.355] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:06:25.680] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:06:26.340] Browser ERROR   uncaughtError: Error: supabaseUrl is required.
+[00:06:29.306] Browser ERROR   uncaughtError: Error: supabaseUrl is required.
+[00:08:31.650] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.657] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.663] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.665] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.818] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.822] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.825] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.827] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.836] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.838] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.844] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.846] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.849] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.856] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.859] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.862] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.864] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.866] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.870] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.872] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.876] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.877] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.881] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.882] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.886] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.888] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.891] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.894] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:08:31.896] Server  LOG      ✓ Compiled in 2.3s
+[00:08:32.304] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:08:32.320] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:08:36.544] Server  LOG      ✓ Compiled in 340ms
+[00:08:38.334] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:08:38.339] Server  ERROR    ⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+[00:08:38.413] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:08:38.414] Server  ERROR    ⨯ Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+[00:08:38.599] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:08:38.600] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:08:38.717] Server  LOG      ✓ Compiled in 93ms
+[00:08:40.304] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Header`.
+[00:08:41.319] Browser ERROR   uncaughtError: Error: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object. You likely forgot to export your component from the file it's defined in, or you might have mixed up default and named imports.
+
+Check the render method of `Header`.
+[00:10:33.192] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.201] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.208] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.212] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.313] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.315] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.318] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.319] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.328] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.330] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.332] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.334] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.336] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.347] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.349] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.351] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.353] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.354] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.363] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.365] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.370] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.373] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.383] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.385] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.387] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.389] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.391] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.395] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.397] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.398] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.400] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.402] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.407] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.409] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.411] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.412] Server  ERROR    ⨯ ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:10:33.420] Server  LOG      ✓ Compiled in 2.1s
+[00:10:34.315] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:10:34.316] Browser ERROR   ./app/_components/Header.js:3:1
+Module not found: Can't resolve '@/app/_components/HeaderClient'
+  1 | import Navigation from '@/app/_components/Navigation';
+  2 | import Logo from '@/app/_components/Logo';
+> 3 | import HeaderClient from '@/app/_components/HeaderClient';
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  4 |
+  5 | function Header() {
+  6 |   return (
+
+Import map: aliased to relative './app/_components/HeaderClient' inside of [project]/
+
+Import trace:
+  Server Component:
+    ./app/_components/Header.js
+    ./app/layout.js
+
+https://nextjs.org/docs/messages/module-not-found
+[00:10:36.843] Server  LOG      ✓ Compiled in 139ms
+[00:15:38.091] Server  LOG      ✓ Compiled in 613ms
+[00:15:40.312] Browser WARN    Image with src "/about-2.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:15:53.372] Server  LOG      ○ Compiling /cabins ...
+[00:15:54.574] Server  LOG     SESSION IN CABIN LIST: null
+[00:15:54.796] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:16:50.942] Server  LOG      ✓ Compiled in 112ms
+[00:16:53.481] Server  LOG     SESSION IN CABIN LIST: null
+[00:16:53.725] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:16:54.304] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-002.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.304] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.304] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-003.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.305] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-004.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.305] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-005.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.305] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-006.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.305] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-007.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:16:54.305] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-008.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:17:10.959] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:10.970] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:17:11.196] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:11.210] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:17:11.457] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:11.468] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:17:16.320] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:16.329] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:17:16.496] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:16.506] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:17:16.656] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:16.662] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:17:53.730] Server  LOG      ✓ Compiled in 94ms
+[00:17:59.016] Server  LOG     SESSION IN CABIN LIST: null
+[00:17:59.296] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:17.898] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:17.917] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:18.249] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:18.256] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:18.471] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:18.485] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:21.483] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:21.519] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:22.029] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:22.040] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:22.231] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:22.240] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:19:49.429] Server  LOG     SESSION IN CABIN LIST: null
+[00:19:49.889] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:21:16.571] Browser WARN    Image with src "/about-2.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:21:17.718] Server  LOG      ○ Compiling /login ...
+[00:22:07.314] Browser WARN    Image with src "/_next/static/media/bg.6688353e.png" has "fill" and parent element with invalid "position". Provided "static" should be one of absolute,fixed,relative.
+[00:22:27.591] Server  LOG      ✓ Compiled in 83ms
+[00:22:48.378] Browser ERROR   Received `%s` for a non-boolean attribute `%s`.
+
+If you want to write it to the DOM, pass a string instead: %s="%s" or %s={value.toString()}. true fill fill true fill
+[00:22:59.312] Server  LOG      ✓ Compiled in 177ms
+[00:23:06.784] Server  LOG      ✓ Compiled in 119ms
+[00:23:10.589] Server  LOG     SESSION IN CABIN LIST: null
+[00:23:11.080] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:24:44.677] Server  LOG     SESSION IN CABIN LIST: null
+[00:24:45.007] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-002.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-003.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-004.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-005.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-006.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-007.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:24:47.449] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-008.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:25:42.806] Server  LOG      ✓ Compiled in 517ms
+[00:25:42.850] Server  LOG     SESSION IN CABIN LIST: null
+[00:25:42.876] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:25:58.421] Browser WARN    Image with src "/about-2.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:26:06.681] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:26:06.817] Browser WARN    Image with src "/about-2.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:26:38.787] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:27:13.144] Browser WARN    Image with src "/_next/static/media/logo.c7c66129.png" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:28:35.350] Server  LOG     SESSION IN CABIN LIST: null
+[00:28:35.621] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:28:36.132] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-002.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.132] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-001.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.132] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-003.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.132] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-004.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.132] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-005.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.133] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-006.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.133] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-007.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:28:36.133] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-008.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:30:37.542] Server  LOG      ✓ Compiled in 826ms
+[00:30:39.335] Server  LOG     SESSION IN CABIN LIST: null
+[00:30:39.363] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:30:45.529] Server  LOG     SESSION IN CABIN LIST: null
+[00:30:46.029] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:30:52.814] Server  LOG     SESSION IN CABIN LIST: null
+[00:30:53.129] Server  LOG     [{...},{...},{...},{...},{...},{...},{...},{...}]
+[00:31:39.533] Server  LOG      ○ Compiling /cabins/[cabinId] ...
+[00:31:43.604] Browser WARN    Image with src "https://vlonwvizvdymyfzrooow.supabase.co/storage/v1/object/public/cabin-images/cabin-002.jpg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:34:04.341] Server  LOG      ✓ Compiled in 340ms
+[00:35:17.678] Server  LOG      ✓ Compiled in 172ms
+[00:36:06.374] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\_591e1be4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.406] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.436] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_11ff55b6._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.449] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.457] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.464] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.467] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.475] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.481] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:36:06.484] Server  ERROR    ⨯ Error: Booking could not be created
+[00:36:57.215] Server  LOG      ✓ Compiled in 1697ms
+[00:37:12.813] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\_591e1be4._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.816] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\compiled\next-server\app-page-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.832] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\.next\dev\server\chunks\ssr\node_modules_11ff55b6._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.833] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.834] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.835] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.836] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.837] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.838] Server  ERROR   C:\Users\monta\Escritorio\REACT\the-wild-oasis-website\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[00:37:12.839] Server  ERROR    ⨯ Error: Booking could not be created

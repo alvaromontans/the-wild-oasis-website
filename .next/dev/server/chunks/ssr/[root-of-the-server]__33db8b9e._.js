@@ -96,6 +96,7 @@ function Cabin({ cabin }) {
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                     src: image,
                     fill: true,
+                    sizes: "(max-width: 768px) 100vw, 50vw",
                     className: "object-cover",
                     alt: `Cabin ${name}`
                 }, void 0, false, {
@@ -118,7 +119,7 @@ function Cabin({ cabin }) {
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/_components/Cabin.js",
-                        lineNumber: 21,
+                        lineNumber: 22,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -127,12 +128,12 @@ function Cabin({ cabin }) {
                             children: description
                         }, void 0, false, {
                             fileName: "[project]/app/_components/Cabin.js",
-                            lineNumber: 26,
+                            lineNumber: 27,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/app/_components/Cabin.js",
-                        lineNumber: 25,
+                        lineNumber: 26,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
@@ -145,7 +146,7 @@ function Cabin({ cabin }) {
                                         className: "h-5 w-5 text-primary-600"
                                     }, void 0, false, {
                                         fileName: "[project]/app/_components/Cabin.js",
-                                        lineNumber: 31,
+                                        lineNumber: 32,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -157,20 +158,20 @@ function Cabin({ cabin }) {
                                                 children: max_capacity
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/Cabin.js",
-                                                lineNumber: 33,
+                                                lineNumber: 34,
                                                 columnNumber: 25
                                             }, this),
                                             " guests"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/Cabin.js",
-                                        lineNumber: 32,
+                                        lineNumber: 33,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/_components/Cabin.js",
-                                lineNumber: 30,
+                                lineNumber: 31,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -180,7 +181,7 @@ function Cabin({ cabin }) {
                                         className: "h-5 w-5 text-primary-600"
                                     }, void 0, false, {
                                         fileName: "[project]/app/_components/Cabin.js",
-                                        lineNumber: 37,
+                                        lineNumber: 38,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -193,20 +194,20 @@ function Cabin({ cabin }) {
                                                 children: "Dolomites"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/Cabin.js",
-                                                lineNumber: 40,
+                                                lineNumber: 41,
                                                 columnNumber: 15
                                             }, this),
                                             " (Italy)"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/Cabin.js",
-                                        lineNumber: 38,
+                                        lineNumber: 39,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/_components/Cabin.js",
-                                lineNumber: 36,
+                                lineNumber: 37,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
@@ -216,7 +217,7 @@ function Cabin({ cabin }) {
                                         className: "h-5 w-5 text-primary-600"
                                     }, void 0, false, {
                                         fileName: "[project]/app/_components/Cabin.js",
-                                        lineNumber: 44,
+                                        lineNumber: 45,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -228,32 +229,32 @@ function Cabin({ cabin }) {
                                                 children: "100%"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/Cabin.js",
-                                                lineNumber: 46,
+                                                lineNumber: 47,
                                                 columnNumber: 23
                                             }, this),
                                             " guaranteed"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/Cabin.js",
-                                        lineNumber: 45,
+                                        lineNumber: 46,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/app/_components/Cabin.js",
-                                lineNumber: 43,
+                                lineNumber: 44,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/_components/Cabin.js",
-                        lineNumber: 29,
+                        lineNumber: 30,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/_components/Cabin.js",
-                lineNumber: 20,
+                lineNumber: 21,
                 columnNumber: 7
             }, this)
         ]

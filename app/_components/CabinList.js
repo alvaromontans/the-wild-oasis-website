@@ -1,14 +1,10 @@
 
 import CabinCard from "@/app/_components/CabinCard";
 import { getCabins } from "../_lib/data-service";
-import { auth } from "@/app/_lib/auth";
 
 
 async function CabinList({ filter }) {
-  const session = await auth();
-  console.log("SESSION IN CABIN LIST:", session);
   const cabins = await getCabins();
-  console.log(cabins);
 
   if (!cabins.length) return null;
 

@@ -54,6 +54,7 @@ export default async function Page() {
         <Image
           src="/about-2.jpg"
           fill
+          sizes="(max-width: 768px) 100vw, 50vw"
           className="object-cover"
           alt="Family that manages The Wild Oasis"
         />

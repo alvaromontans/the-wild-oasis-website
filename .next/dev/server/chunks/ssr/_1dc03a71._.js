@@ -43,7 +43,7 @@ async function updateGuest(formData) {
         country_flag,
         national_ID
     };
-    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("guests").update(updateData).eq("id", session.user.guest_id);
+    const { data, error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("guests").update(updateData).eq("id", session.user.guestId);
     if (error) throw new Error("Guest could not be updated");
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$cache$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["revalidatePath"])("/account/profile");
 }

@@ -5,14 +5,19 @@ import bg from "@/public/bg.png";
 export default function Page() {
   return (
     <main className="mt-24">
-      <Image
-        src={bg}
-        fill
-        placeholder="blur"
-        quality={80}
-        className="object-cover object-top"
-        alt="Mountains and forests with two cabins"
-      />
+      <div className="absolute inset-0 -z-10 h-full">
+        <Image
+          src={bg}
+          fill
+          style={{
+            objectFit: 'cover', // cover, contain, none
+          }}
+          placeholder="blur"
+          quality={80}
+          className="object-cover object-top"
+          alt="Mountains and forests with two cabins"
+        />
+      </div>
 
       <div className="relative z-10 text-center">
         <h1 className="text-8xl text-primary-50 mb-10 tracking-tight font-normal">
