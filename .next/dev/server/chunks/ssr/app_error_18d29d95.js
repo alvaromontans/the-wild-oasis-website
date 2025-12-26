@@ -30,9 +30,9 @@ function Error({ error, reset }) {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                className: "inline-block bg-accent-500 text-primary-800 px-6 py-3 text-lg",
+                className: "inline-block bg-accent-500 text-primary-200 px-6 py-3 text-lg",
                 onClick: reset,
-                children: "Try again"
+                children: "Inténtalo de nuevo"
             }, void 0, false, {
                 fileName: "[project]/app/error.js",
                 lineNumber: 9,

@@ -20,7 +20,7 @@ function ReservationProvider({ children }) {
 function useReservation() {
   const context = useContext(ReservationContext);
   if (context === undefined)
-    throw new Error("Context was used outside provider");
+    throw new Error("Context tiene que ser usado dentro de un ReservationProvider");
   return context;
 }
 

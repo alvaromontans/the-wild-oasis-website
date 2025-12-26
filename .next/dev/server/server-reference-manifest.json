@@ -1,21 +1,21 @@
 {
   "node": {
-    "004d84d871310e384cd494f7ed87263aa0d31a479b": {
+    "6071c585db6bbe7c377aa8cb55fb081e9905ebc90a": {
       "workers": {
-        "app/login/page": {
-          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+        "app/cabins/[cabinId]/page": {
+          "moduleId": "[project]/.next-internal/server/app/cabins/[cabinId]/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
           "async": false,
-          "exportedName": "signInAction",
+          "exportedName": "createBooking",
           "filename": "app/_lib/actions.js"
         }
       },
       "layer": {
-        "app/login/page": "rsc"
+        "app/cabins/[cabinId]/page": "action-browser"
       },
       "filename": "app/_lib/actions.js",
-      "exportedName": "signInAction"
+      "exportedName": "createBooking"
     },
-    "0085db6fe1330199df81bd3ae2c3e4982db9c4feab": {
+    "00d280601aa7276c830f61804499fd5f28cdd3089f": {
       "workers": {
         "app/account/page": {
           "moduleId": "[project]/.next-internal/server/app/account/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
@@ -34,105 +34,47 @@
           "async": false,
           "exportedName": "signOutAction",
           "filename": "app/_lib/actions.js"
-        },
-        "app/login/page": {
-          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
-          "async": false,
-          "exportedName": "signOutAction",
-          "filename": "app/_lib/actions.js"
         }
       },
       "layer": {
         "app/account/page": "action-browser",
         "app/account/profile/page": "action-browser",
-        "app/account/reservations/page": "action-browser",
-        "app/login/page": "rsc"
+        "app/account/reservations/page": "action-browser"
       },
       "filename": "app/_lib/actions.js",
       "exportedName": "signOutAction"
     },
-    "400916c7a5b714f76c993d69b04700d784324eef8e": {
-      "workers": {
-        "app/login/page": {
-          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
-          "async": false,
-          "exportedName": "updateBooking",
-          "filename": "app/_lib/actions.js"
-        }
-      },
-      "layer": {
-        "app/login/page": "rsc"
-      },
-      "filename": "app/_lib/actions.js",
-      "exportedName": "updateBooking"
-    },
-    "40327819ffa025a617545c95c9b5cc503de7ff4a1e": {
+    "40ace7f24cc27d1efee9f94f5919dd90be46255bfa": {
       "workers": {
         "app/account/reservations/page": {
           "moduleId": "[project]/.next-internal/server/app/account/reservations/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
           "async": false,
           "exportedName": "deleteBooking",
           "filename": "app/_lib/actions.js"
-        },
-        "app/login/page": {
-          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
-          "async": false,
-          "exportedName": "deleteBooking",
-          "filename": "app/_lib/actions.js"
         }
       },
       "layer": {
-        "app/account/reservations/page": "action-browser",
-        "app/login/page": "rsc"
+        "app/account/reservations/page": "action-browser"
       },
       "filename": "app/_lib/actions.js",
       "exportedName": "deleteBooking"
     },
-    "405a319a024fa53e6ff2462e295a51a1430d686af7": {
+    "40fd8787e7f4797dbd8db0135a70cb573b5ddbcbbf": {
       "workers": {
         "app/account/profile/page": {
           "moduleId": "[project]/.next-internal/server/app/account/profile/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
           "async": false,
           "exportedName": "updateGuest",
           "filename": "app/_lib/actions.js"
-        },
-        "app/login/page": {
-          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
-          "async": false,
-          "exportedName": "updateGuest",
-          "filename": "app/_lib/actions.js"
         }
       },
       "layer": {
-        "app/account/profile/page": "action-browser",
-        "app/login/page": "rsc"
+        "app/account/profile/page": "action-browser"
       },
       "filename": "app/_lib/actions.js",
       "exportedName": "updateGuest"
-    },
-    "6044099f87fccecd4b8238624e357f299e7fa1ed41": {
-      "workers": {
-        "app/cabins/[cabinId]/page": {
-          "moduleId": "[project]/.next-internal/server/app/cabins/[cabinId]/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
-          "async": false,
-          "exportedName": "createBooking",
-          "filename": "app/_lib/actions.js"
-        },
-        "app/login/page": {
-          "moduleId": "[project]/.next-internal/server/app/login/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
-          "async": false,
-          "exportedName": "createBooking",
-          "filename": "app/_lib/actions.js"
-        }
-      },
-      "layer": {
-        "app/cabins/[cabinId]/page": "action-browser",
-        "app/login/page": "rsc"
-      },
-      "filename": "app/_lib/actions.js",
-      "exportedName": "createBooking"
     }
   },
   "edge": {},
-  "encryptionKey": "DTRDtb3WfPty+BUO9l0Tr+5ZNZ3vXKmIGyYsRi3eJ7s="
+  "encryptionKey": "T6NG75kW/vjv9cOtR98/G3ywFCw+KkdXwbACp/B13tQ="
 }

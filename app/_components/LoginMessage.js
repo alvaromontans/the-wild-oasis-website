@@ -4,12 +4,12 @@ function LoginMessage() {
   return (
     <div className="grid bg-primary-800 ">
       <p className="text-center text-xl py-12 self-center">
-        Please{" "}
+        Por favor{" "}
         <Link href="/login" className="underline text-accent-500">
-          login
+          inicia sesión
         </Link>{" "}
-        to reserve this
-        <br /> cabin right now
+        to reservar esta
+        <br /> cabaña
       </p>
     </div>
   );

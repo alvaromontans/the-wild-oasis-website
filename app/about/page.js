@@ -6,8 +6,19 @@ import { getCabins } from "../_lib/data-service";
 export const revalidate = 86400;
 
 export const metadata = {
-  title: "About",
+  title: "Sobre The Wild Oasis",
 };
+
+export const images = [
+  {
+    src: image1,
+    alt: "Cabaña desde fuera",
+  },
+  {
+    src: image2,
+    alt: "Familia que gestiona The Wild Oasis"
+  }
+];
 
 export default async function Page() {
   const cabins = await getCabins();
@@ -16,77 +27,71 @@ export default async function Page() {
     <div className="grid grid-cols-5 gap-x-24 gap-y-32 text-lg items-center">
       <div className="col-span-3">
         <h1 className="text-4xl mb-10 text-accent-400 font-medium">
-          Welcome to The Wild Oasis
+          Bienvenid@ a The Wild Oasis
         </h1>
 
         <div className="space-y-8">
           <p>
-            Where nature&apos;s beauty and comfortable living blend seamlessly.
-            Hidden away in the heart of the Italian Dolomites, this is your
-            paradise away from home. But it&apos;s not just about the luxury
-            cabins. It&apos;s about the experience of reconnecting with nature
-            and enjoying simple pleasures with family.
+            Donde la belleza de la naturaleza y la comodidad se fusionan a la perfección.
+            Escondido en el corazón de los Dolomitas italianos, este es su
+            paraíso lejos de casa. Pero no se trata solo de cabañas de lujo.
+            Se trata de la experiencia de reconectar con la naturaleza
+            y disfrutar de los placeres sencillos con la familia.
           </p>
           <p>
-            Our {cabins.length} luxury cabins provide a cozy base, but the real
-            freedom and peace you&apos;ll find in the surrounding mountains.
-            Wander through lush forests, breathe in the fresh air, and watch the
-            stars twinkle above from the warmth of a campfire or your hot tub.
+            Nuestras {cabins.length} cabañas de lujo proporcionan un alojamiento acogedor, pero la verdadera
+            libertad y paz la encontrará en las montañas circundantes.
+            Pasee por frondosos bosques, respire aire fresco y contemple el
+            centelleo de las estrellas desde la calidez de una hoguera o su jacuzzi.
           </p>
           <p>
-            This is where memorable moments are made, surrounded by
-            nature&apos;s splendor. It&apos;s a place to slow down, relax, and
-            feel the joy of being together in a beautiful setting.
+            Aquí es donde se crean momentos memorables, rodeados por
+            el esplendor de la naturaleza. Es un lugar para reducir el ritmo, relajarse y
+            sentir la alegría de estar juntos en un entorno precioso.
           </p>
         </div>
       </div>
 
-      <div className="col-span-2">
-        <Image
-          src={image1}
-          alt="Family sitting around a fire pit in front of cabin"
-          placeholder="blur"
-          quality={80}
-        />
-      </div>
-
-      <div className="relative aspect-square col-span-2">
-        <Image
-          src="/about-2.jpg"
-          fill
-          sizes="(max-width: 768px) 100vw, 50vw"
-          className="object-cover"
-          alt="Family that manages The Wild Oasis"
-        />
-      </div>
+      {images.map(image => (
+        <div key={image.alt} className="relative aspect-square col-span-2">
+          <Image
+            src={image.src}
+            alt={image.alt}
+            loading="eager"
+            sizes="(max-width: 768px) 100vw, 50vw"
+            className="object-cover"
+            fill
+          />
+        </div>
+      ))}
 
       <div className="col-span-3">
         <h1 className="text-4xl mb-10 text-accent-400 font-medium">
-          Managed by our family since 1962
+          Gestionado por nuestra familia desde 1962.
         </h1>
 
         <div className="space-y-8">
           <p>
-            Since 1962, The Wild Oasis has been a cherished family-run retreat.
-            Started by our grandparents, this haven has been nurtured with love
-            and care, passing down through our family as a testament to our
-            dedication to creating a warm, welcoming environment.
+            Desde 1962, The Wild Oasis ha sido un apreciado refugio familiar.
+            Fundado por nuestros abuelos, este remanso de paz ha sido cuidado con amor
+            y esmero, y se ha transmitido de generación en generación como testimonio de nuestra
+            dedicación por crear un ambiente cálido y acogedor.
           </p>
           <p>
-            Over the years, we&apos;ve maintained the essence of The Wild Oasis,
-            blending the timeless beauty of the mountains with the personal
-            touch only a family business can offer. Here, you&apos;re not just a
-            guest; you&apos;re part of our extended family. So join us at The
-            Wild Oasis soon, where tradition meets tranquility, and every visit
-            is like coming home.
+            A lo largo de los años, hemos mantenido la esencia de The Wild Oasis,
+            combinando la belleza atemporal de las montañas con el toque personal
+            que solo una empresa familiar puede ofrecer. Aquí, usted no es solo un
+            huésped, sino que forma parte de nuestra gran familia. Así que únase a nosotros en The
+            Wild Oasis pronto, donde la tradición se une a la tranquilidad y cada visita
+            es como volver a casa.
           </p>
 
           <div>
             <a
               href="/cabins"
-              className="inline-block mt-4 bg-accent-500 px-8 py-5 text-primary-800 text-lg font-semibold hover:bg-accent-600 transition-all"
+              className="inline-block mt-4 bg-accent-500 px-8 py-5 text-primary-50 text-lg font-semibold hover:bg-accent-700 transition-all"
             >
-              Explore our luxury cabins
+              Explora nuestras cabañas
             </a>
           </div>
         </div>

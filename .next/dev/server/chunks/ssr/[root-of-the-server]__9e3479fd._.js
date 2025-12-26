@@ -46,34 +46,42 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$servi
 ;
 async function SelectCountry({ defaultCountry, name, id, className }) {
     const countries = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getCountries"])();
-    const flag = countries.find((country)=>country.name === defaultCountry)?.flag ?? "";
+    const sortedCountries = countries.sort((a, b)=>{
+        const nameA = a.translations?.spa?.common || a.name.common;
+        const nameB = b.translations?.spa?.common || b.name.common;
+        return nameA.localeCompare(nameB, "es");
+    });
+    const defaultCountryObj = sortedCountries.find((c)=>(c.translations?.spa?.common || c.name.common) === defaultCountry);
+    const defaultFlag = defaultCountryObj?.flag ?? "";
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
         name: name,
         id: id,
-        // Here we use a trick to encode BOTH the country name and the flag into the value. Then we split them up again later in the server action
-        defaultValue: `${defaultCountry}%${flag}`,
+        defaultValue: `${defaultCountry}%${defaultFlag}`,
         className: className,
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                 value: "",
-                children: "Select country..."
+                children: "Selecciona país..."
             }, void 0, false, {
                 fileName: "[project]/app/_components/SelectCountry.js",
-                lineNumber: 16,
+                lineNumber: 24,
                 columnNumber: 7
             }, this),
-            countries.map((c)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                    value: `${c.name}%${c.flag}`,
-                    children: c.name
-                }, c.name, false, {
+            sortedCountries.map((c, index)=>{
+                const countryName = c.translations?.spa?.common || c.name.common;
+                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                    value: `${countryName}%${c.flag}`,
+                    children: countryName
+                }, c.cca3 || countryName || index, false, {
                     fileName: "[project]/app/_components/SelectCountry.js",
-                    lineNumber: 18,
-                    columnNumber: 9
-                }, this))
+                    lineNumber: 28,
+                    columnNumber: 11
+                }, this);
+            })
         ]
     }, void 0, true, {
         fileName: "[project]/app/_components/SelectCountry.js",
-        lineNumber: 9,
+        lineNumber: 18,
         columnNumber: 5
     }, this);
 }
@@ -135,7 +143,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$servi
 ;
 ;
 const metadata = {
-    title: "Update profile"
+    title: "Actualizar perfil"
 };
 async function Page() {
     const session = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$auth$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["auth"])();
@@ -144,7 +152,7 @@ async function Page() {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                 className: "font-semibold text-2xl text-accent-400 mb-4",
-                children: "Update your guest profile"
+                children: "Actualiza tu perfil"
             }, void 0, false, {
                 fileName: "[project]/app/account/profile/page.js",
                 lineNumber: 16,
@@ -152,7 +160,7 @@ async function Page() {
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                 className: "text-lg mb-8 text-primary-200",
-                children: "Providing the following information will make your check-in process faster and smoother. See you soon!"
+                children: "Proporcionar la siguiente información hará que su proceso de registro sea más rápido y sencillo. ¡Nos vemos pronto!"
             }, void 0, false, {
                 fileName: "[project]/app/account/profile/page.js",
                 lineNumber: 20,

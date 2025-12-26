@@ -2,7 +2,7 @@ module.exports = [
 "[project]/app/_lib/actions.js [app-rsc] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
-/* __next_internal_action_entry_do_not_use__ [{"004d84d871310e384cd494f7ed87263aa0d31a479b":"signInAction","0085db6fe1330199df81bd3ae2c3e4982db9c4feab":"signOutAction","400916c7a5b714f76c993d69b04700d784324eef8e":"updateBooking","40327819ffa025a617545c95c9b5cc503de7ff4a1e":"deleteBooking","405a319a024fa53e6ff2462e295a51a1430d686af7":"updateGuest","6044099f87fccecd4b8238624e357f299e7fa1ed41":"createBooking"},"",""] */ __turbopack_context__.s([
+/* __next_internal_action_entry_do_not_use__ [{"007c46817b2e1548ac847fac32eb3ed165bec27705":"signInAction","00d280601aa7276c830f61804499fd5f28cdd3089f":"signOutAction","406e94ae08397db337f7de90de18962694c8982399":"updateBooking","40ace7f24cc27d1efee9f94f5919dd90be46255bfa":"deleteBooking","40fd8787e7f4797dbd8db0135a70cb573b5ddbcbbf":"updateGuest","6071c585db6bbe7c377aa8cb55fb081e9905ebc90a":"createBooking"},"",""] */ __turbopack_context__.s([
     "createBooking",
     ()=>createBooking,
     "deleteBooking",
@@ -50,28 +50,34 @@ async function updateGuest(formData) {
 async function createBooking(bookingData, formData) {
     const session = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$auth$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["auth"])();
     if (!session) throw new Error("You must be logged in");
+    console.log("createBooking bookingData:", bookingData);
+    console.log("createBooking formData:", Object.fromEntries(formData.entries()));
+    console.log("session user:", session.user);
     const newBooking = {
         ...bookingData,
-        guest_id: session.user.guest_id,
-        num_guests: Number(formData.get("num_guests")),
-        observations: formData.get("observations").slice(0, 1000),
-        extrasPrice: 0,
-        total_price: bookingData.cabinPrice,
-        isPaid: false,
-        hasBreakfast: false,
+        start_date: bookingData.start_date.toISOString(),
+        end_date: bookingData.end_date.toISOString(),
+        guest_id: session.user.guestId,
+        num_guests: Number(formData.get("guests")),
+        observations: formData.get("observations")?.slice(0, 1000) ?? "",
+        extras_price: 0,
+        total_price: bookingData.cabin_price,
+        is_paid: false,
+        has_breakfast: false,
         status: "unconfirmed"
     };
+    console.log("New Booking to insert:", newBooking);
     const { error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").insert([
         newBooking
     ]);
-    if (error) throw new Error("Booking could not be created");
+    if (error) throw new Error("No se ha podido crear la reserva, intentélo más tarde.");
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$cache$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["revalidatePath"])(`/cabins/${bookingData.cabin_id}`);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$components$2f$navigation$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["redirect"])("/cabins/thankyou");
 }
 async function deleteBooking(booking_id) {
     const session = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$auth$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["auth"])();
     if (!session) throw new Error("You must be logged in");
-    const guestBookings = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getBookings"])(session.user.guest_id);
+    const guestBookings = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getBookings"])(session.user.guestId);
     const guestbooking_ids = guestBookings.map((booking)=>booking.id);
     if (!guestbooking_ids.includes(booking_id)) throw new Error("You are not allowed to delete this booking");
     const { error } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").delete().eq("id", booking_id);
@@ -84,7 +90,7 @@ async function updateBooking(formData) {
     const session = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$auth$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["auth"])();
     if (!session) throw new Error("You must be logged in");
     // 2) Authorization
-    const guestBookings = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getBookings"])(session.user.guest_id);
+    const guestBookings = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getBookings"])(session.user.guestId);
     const guestbooking_ids = guestBookings.map((booking)=>booking.id);
     if (!guestbooking_ids.includes(booking_id)) throw new Error("You are not allowed to update this booking");
     // 3) Building update data
@@ -121,12 +127,12 @@ async function signOutAction() {
     signInAction,
     signOutAction
 ]);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(updateGuest, "405a319a024fa53e6ff2462e295a51a1430d686af7", null);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(createBooking, "6044099f87fccecd4b8238624e357f299e7fa1ed41", null);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(deleteBooking, "40327819ffa025a617545c95c9b5cc503de7ff4a1e", null);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(updateBooking, "400916c7a5b714f76c993d69b04700d784324eef8e", null);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(signInAction, "004d84d871310e384cd494f7ed87263aa0d31a479b", null);
-(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(signOutAction, "0085db6fe1330199df81bd3ae2c3e4982db9c4feab", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(updateGuest, "40fd8787e7f4797dbd8db0135a70cb573b5ddbcbbf", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(createBooking, "6071c585db6bbe7c377aa8cb55fb081e9905ebc90a", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(deleteBooking, "40ace7f24cc27d1efee9f94f5919dd90be46255bfa", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(updateBooking, "406e94ae08397db337f7de90de18962694c8982399", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(signInAction, "007c46817b2e1548ac847fac32eb3ed165bec27705", null);
+(0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$build$2f$webpack$2f$loaders$2f$next$2d$flight$2d$loader$2f$server$2d$reference$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["registerServerReference"])(signOutAction, "00d280601aa7276c830f61804499fd5f28cdd3089f", null);
 }),
 "[project]/.next-internal/server/app/cabins/[cabinId]/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript) <locals>", ((__turbopack_context__) => {
 "use strict";
@@ -139,7 +145,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$actions$2e$js
 "use strict";
 
 __turbopack_context__.s([
-    "6044099f87fccecd4b8238624e357f299e7fa1ed41",
+    "6071c585db6bbe7c377aa8cb55fb081e9905ebc90a",
     ()=>__TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$actions$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["createBooking"]
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f2e$next$2d$internal$2f$server$2f$app$2f$cabins$2f5b$cabinId$5d2f$page$2f$actions$2e$js__$7b$__ACTIONS_MODULE0__$3d3e$__$225b$project$5d2f$app$2f$_lib$2f$actions$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$2922$__$7d$__$5b$app$2d$rsc$5d$__$28$server__actions__loader$2c$__ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i('[project]/.next-internal/server/app/cabins/[cabinId]/page/actions.js { ACTIONS_MODULE0 => "[project]/app/_lib/actions.js [app-rsc] (ecmascript)" } [app-rsc] (server actions loader, ecmascript) <locals>');

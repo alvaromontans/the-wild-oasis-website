@@ -24,7 +24,6 @@ function isAlreadyBooked(range, datesArr) {
 
 function DateSelector({ settings, cabin, bookedDates }) {
   const { range, setRange, resetRange } = useReservation();
-
   const displayRange = isAlreadyBooked(range, bookedDates) ? {} : range;
 
   const { regular_price, discount } = cabin;
@@ -37,20 +36,20 @@ function DateSelector({ settings, cabin, bookedDates }) {
     <div className="flex flex-col justify-between">
       <BookingDatePicker {...{ displayRange, setRange, minBookingLength, maxBookingLength, bookedDates }} />
 
-      <div className="flex items-center justify-between px-8 bg-accent-500 text-primary-800 h-[72px]">
+      <div className="flex items-center justify-between px-8 bg-accent-400 h-[72px]">
         <div className="flex items-baseline gap-6">
           <p className="flex gap-2 items-baseline">
             {discount > 0 ? (
               <>
-                <span className="text-2xl">${regular_price - discount}</span>
+                <span className="text-2xl">{regular_price - discount} €</span>
                 <span className="line-through font-semibold text-primary-700">
-                  ${regular_price}
+                  {regular_price} €
                 </span>
               </>
             ) : (
-              <span className="text-2xl">${regular_price}</span>
+              <span className="text-2xl">{regular_price} €</span>
             )}
-            <span className="">/night</span>
+            <span className="">/noche</span>
           </p>
           {num_nights ? (
             <>
@@ -59,7 +58,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
               </p>
               <p>
                 <span className="text-lg font-bold uppercase">Total</span>{" "}
-                <span className="text-2xl font-semibold">${cabinPrice}</span>
+                <span className="text-2xl font-semibold">{cabinPrice} €</span>
               </p>
             </>
           ) : null}
@@ -70,7 +69,7 @@ function DateSelector({ settings, cabin, bookedDates }) {
             className="border border-primary-800 py-2 px-4 text-sm font-semibold"
             onClick={resetRange}
           >
-            Clear
+            Borrar
           </button>
         ) : null}
       </div>

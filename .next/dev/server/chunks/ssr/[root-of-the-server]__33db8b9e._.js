@@ -114,7 +114,7 @@ function Cabin({ cabin }) {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
                         className: "text-accent-100 font-black text-7xl mb-5 translate-x-[-254px] bg-primary-950 p-6 pb-1 w-[150%]",
                         children: [
-                            "Cabin ",
+                            "Cabaña ",
                             name
                         ]
                     }, void 0, true, {
@@ -152,16 +152,16 @@ function Cabin({ cabin }) {
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "text-lg",
                                         children: [
-                                            "For up to ",
+                                            "Hasta un máximo de ",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: "font-bold",
                                                 children: max_capacity
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/Cabin.js",
                                                 lineNumber: 34,
-                                                columnNumber: 25
+                                                columnNumber: 34
                                             }, this),
-                                            " guests"
+                                            " huéspedes"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/Cabin.js",
@@ -187,7 +187,7 @@ function Cabin({ cabin }) {
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "text-lg",
                                         children: [
-                                            "Located in the heart of the",
+                                            "Localizada en el corazón de las",
                                             " ",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: "font-bold",
@@ -197,7 +197,7 @@ function Cabin({ cabin }) {
                                                 lineNumber: 41,
                                                 columnNumber: 15
                                             }, this),
-                                            " (Italy)"
+                                            " (Italia)"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/Cabin.js",
@@ -223,16 +223,16 @@ function Cabin({ cabin }) {
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "text-lg",
                                         children: [
-                                            "Privacy ",
+                                            "Privacidad ",
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 className: "font-bold",
                                                 children: "100%"
                                             }, void 0, false, {
                                                 fileName: "[project]/app/_components/Cabin.js",
                                                 lineNumber: 47,
-                                                columnNumber: 23
+                                                columnNumber: 26
                                             }, this),
-                                            " guaranteed"
+                                            " garantizada"
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/app/_components/Cabin.js",
@@ -319,25 +319,25 @@ function LoginMessage() {
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
             className: "text-center text-xl py-12 self-center",
             children: [
-                "Please",
+                "Por favor",
                 " ",
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                     href: "/login",
                     className: "underline text-accent-500",
-                    children: "login"
+                    children: "inicia sesión"
                 }, void 0, false, {
                     fileName: "[project]/app/_components/LoginMessage.js",
                     lineNumber: 8,
                     columnNumber: 9
                 }, this),
                 " ",
-                "to reserve this",
+                "to reservar esta",
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                     fileName: "[project]/app/_components/LoginMessage.js",
                     lineNumber: 12,
                     columnNumber: 9
                 }, this),
-                " cabin right now"
+                " cabaña"
             ]
         }, void 0, true, {
             fileName: "[project]/app/_components/LoginMessage.js",
@@ -476,7 +476,7 @@ async function generateMetadata({ params }) {
     const { cabinId } = resolvedParams;
     const { name } = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$data$2d$service$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["getCabin"])(cabinId);
     return {
-        title: `Cabin ${name}`
+        title: `Cabaña ${name}`
     };
 }
 async function generateStaticParams() {
@@ -505,9 +505,9 @@ async function Page({ params }) {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
                         className: "text-5xl font-semibold text-center mb-10 text-accent-400",
                         children: [
-                            "Reserve ",
+                            "Reserva hoy la cabaña ",
                             cabin.name,
-                            " today. Pay on arrival."
+                            ". Paga a la llegada."
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/cabins/[cabinId]/page.js",

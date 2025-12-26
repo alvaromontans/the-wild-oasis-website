@@ -15,7 +15,7 @@ function UpdateProfileForm({ guest, children }) {
       className="bg-primary-900 py-8 px-12 text-lg flex gap-6 flex-col"
     >
       <div className="space-y-2">
-        <label>Full name</label>
+        <label>Nombre completo</label>
         <input
           disabled
           defaultValue={full_name}
@@ -25,7 +25,7 @@ function UpdateProfileForm({ guest, children }) {
       </div>
 
       <div className="space-y-2">
-        <label>Email address</label>
+        <label>Correo electrónico</label>
         <input
           disabled
           defaultValue={email}
@@ -36,7 +36,7 @@ function UpdateProfileForm({ guest, children }) {
 
       <div className="space-y-2">
         <div className="flex items-center justify-between">
-          <label htmlFor="nationality">Where are you from?</label>
+          <label htmlFor="nationality">¿De dónde provienes?</label>
           {country_flag ? (
             <img
               src={country_flag}
@@ -50,16 +50,17 @@ function UpdateProfileForm({ guest, children }) {
       </div>
 
       <div className="space-y-2">
-        <label htmlFor="national_ID">National ID number</label>
+        <label htmlFor="national_ID">DNI</label>
         <input
           defaultValue={national_ID}
+          type="password"
           name="national_ID"
           className="px-5 py-3 bg-primary-200 text-primary-800 w-full shadow-sm rounded-sm"
         />
       </div>
 
       <div className="flex justify-end items-center gap-6">
-        <SubmitButton pendingLabel="Updating...">Update profile</SubmitButton>
+        <SubmitButton pendingLabel="Updating...">Actualizar perfil</SubmitButton>
       </div>
     </form>
   );

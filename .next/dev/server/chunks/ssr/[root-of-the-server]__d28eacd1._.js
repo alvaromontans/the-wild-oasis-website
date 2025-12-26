@@ -93,7 +93,7 @@ function Filter() {
 }
 function Button({ filter, handleFilter, activeFilter, children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-        className: `px-5 py-2 hover:bg-primary-700 ${filter === activeFilter ? "bg-primary-700 text-primary-50" : ""}`,
+        className: `px-5 py-2 hover:bg-primary-700 hover:text-primary-50 ${filter === activeFilter ? "bg-primary-700 text-primary-50" : ""}`,
         onClick: ()=>handleFilter(filter),
         children: children
     }, void 0, false, {
@@ -135,16 +135,15 @@ function ReservationReminder() {
                         lineNumber: 15,
                         columnNumber: 9
                     }, this),
-                    " Don't forget to reserve your dates ",
+                    " No te olvides de la reserva ",
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                         fileName: "[project]/app/_components/ReservationReminder.js",
                         lineNumber: 15,
-                        columnNumber: 65
+                        columnNumber: 53
                     }, this),
-                    " from",
                     " ",
                     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$format$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["format"])(new Date(range.from), "MMM dd yyyy"),
-                    " to",
+                    " -",
                     " ",
                     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$date$2d$fns$2f$format$2e$mjs__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["format"])(new Date(range.to), "MMM dd yyyy")
                 ]

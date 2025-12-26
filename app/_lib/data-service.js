@@ -66,7 +66,7 @@ export async function getGuest(email) {
 }
 
 export async function getBooking(id) {
-  const { data, error, count } = await supabase
+  const { data, error, count } = await supabaseAdmin
     .from("bookings")
     .select("*")
     .eq("id", id)
@@ -80,9 +80,9 @@ export async function getBooking(id) {
   return data;
 }
 
-export async function getBookings(guest_id) {
-  if (!guest_id) {
-    throw new Error("No guest_id provided to getBookings()");
+export async function getBookings(guestId) {
+  if (!guestId) {
+    throw new Error("No guestId provided to getBookings()");
   }
 
   const { data, error, count } = await supabaseAdmin
@@ -90,11 +90,10 @@ export async function getBookings(guest_id) {
     .select(
       "id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)"
     )
-    .eq("guest_id", guest_id)
+    .eq("guest_id", guestId)
     .order("start_date");
 
   if (error) {
-    console.error(error);
     throw new Error("Bookings could not get loaded");
   }
 
@@ -145,7 +144,7 @@ export async function getSettings() {
 export async function getCountries() {
   try {
     const res = await fetch(
-      "https://restcountries.com/v2/all?fields=name,flag"
+      "https://restcountries.com/v3.1/all?fields=name,flag,cca3,translations"
     );
     const countries = await res.json();
     return countries;

@@ -2,5 +2,5 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/the-wild-oasis-website/app/cabins/loading.js"],"sourcesContent":["import Spinner from \"@/app/_components/Spinner\";\n\nexport default function Loading() {\n  return (\n    <div className=\"grid items-center justify-center\">\n      <Spinner />\n      <p className=\"text-xl text-primary-200\">Loading cabin data...</p>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;;0BACb,8OAAC,wIAAO;;;;;0BACR,8OAAC;gBAAE,WAAU;0BAA2B;;;;;;;;;;;;AAG9C"}}]
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/monta/Escritorio/REACT/the-wild-oasis-website/app/cabins/loading.js"],"sourcesContent":["import Spinner from \"@/app/_components/Spinner\";\n\nexport default function Loading() {\n  return (\n    <div className=\"grid items-center justify-center\">\n      <Spinner />\n      <p className=\"text-xl text-primary-200\">Cargando datos de la cabaña...</p>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AAAA;;;AAEe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;;0BACb,8OAAC,wIAAO;;;;;0BACR,8OAAC;gBAAE,WAAU;0BAA2B;;;;;;;;;;;;AAG9C"}}]
 }

@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
 
   const { name } = await getCabin(cabinId);
 
-  return { title: `Cabin ${name}` };
+  return { title: `Cabaña ${name}` };
 }
 
 export async function generateStaticParams() {
@@ -36,7 +36,7 @@ export default async function Page({ params }) {
 
       <div>
         <h2 className="text-5xl font-semibold text-center mb-10 text-accent-400">
-          Reserve {cabin.name} today. Pay on arrival.
+          Reserva hoy la cabaña {cabin.name}. Paga a la llegada.
         </h2>
 
         <Suspense fallback={<Spinner />}>

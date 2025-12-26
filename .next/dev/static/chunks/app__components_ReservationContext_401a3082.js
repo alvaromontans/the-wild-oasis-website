@@ -41,7 +41,7 @@ _c = ReservationProvider;
 function useReservation() {
     _s1();
     const context = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useContext"])(ReservationContext);
-    if (context === undefined) throw new Error("Context was used outside provider");
+    if (context === undefined) throw new Error("Context tiene que ser usado dentro de un ReservationProvider");
     return context;
 }
 _s1(useReservation, "b9L3QQ+jgeyIrH0NfHrJ8nn7VMU=");

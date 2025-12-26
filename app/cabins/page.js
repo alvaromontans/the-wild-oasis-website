@@ -19,7 +19,7 @@ export default async function Page({ searchParams }) {
       <h1 className="text-4xl mb-5 text-accent-400 font-medium">
         Our Luxury Cabins
       </h1>
-      <p className="text-primary-200 text-lg mb-10">
+      <p className="text-lg mb-10">
         Cozy yet luxurious cabins, located right in the heart of the Italian
         Dolomites. Imagine waking up to beautiful mountain views, spending your
         days exploring the dark forests around, or just relaxing in your private
@@ -31,6 +31,8 @@ export default async function Page({ searchParams }) {
       <div className="flex justify-end mb-8">
         <Filter />
       </div>
+
+      <ReservationReminder />
 
       <Suspense fallback={<Spinner />} key={filter}>
         <CabinList filter={filter} />

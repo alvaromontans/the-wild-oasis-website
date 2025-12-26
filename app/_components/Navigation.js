@@ -5,14 +5,14 @@ export default async function Navigation() {
   const session = await auth();
 
   return (
-    <nav className="z-10 text-xl">
+    <nav className="z-10 text-xl text-primary-100">
       <ul className="flex gap-16 items-center">
         <li>
           <Link
             href="/cabins"
             className="hover:text-accent-400 transition-colors"
           >
-            Cabins
+            Cabañas
           </Link>
         </li>
         <li>
@@ -20,7 +20,7 @@ export default async function Navigation() {
             href="/about"
             className="hover:text-accent-400 transition-colors"
           >
-            About
+            Sobre nosotros
           </Link>
         </li>
         <li>
@@ -35,14 +35,14 @@ export default async function Navigation() {
                 alt={session.user.name}
                 referrerPolicy="no-referrer"
               />
-              <span>Guest area</span>
+              <span>{session.user.name.split(" ").at(0)}</span>
             </Link>
           ) : (
             <Link
               href="/account"
               className="hover:text-accent-400 transition-colors"
             >
-              Guest area
+              Área de huéspedes
             </Link>
           )}
         </li>

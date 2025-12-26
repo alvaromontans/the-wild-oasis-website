@@ -8,7 +8,7 @@ function DeleteReservation({ booking_id, onDelete }) {
   const [isPending, startTransition] = useTransition();
 
   function handleDelete() {
-    if (confirm("Are you sure you want to delete this reservation?"))
+    if (confirm("¿Estás seguro/a de que quieres cancelar esta reserva?"))
       startTransition(() => onDelete(booking_id));
   }
 
@@ -20,7 +20,7 @@ function DeleteReservation({ booking_id, onDelete }) {
       {!isPending ? (
         <>
           <TrashIcon className="h-5 w-5 text-primary-600 group-hover:text-primary-800 transition-colors" />
-          <span className="mt-1">Delete</span>
+          <span className="mt-1">Eliminar</span>
         </>
       ) : (
         <span className="mx-auto">

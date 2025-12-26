@@ -27,7 +27,7 @@ __turbopack_context__.n(__turbopack_context__.i("[project]/app/not-found.js [app
 }),
 "[project]/public/bg.png (static in ecmascript, tag client)", ((__turbopack_context__) => {
 
-__turbopack_context__.v("/_next/static/media/bg.6688353e.png");}),
+__turbopack_context__.v("/_next/static/media/bg.4e7fa428.png");}),
 "[project]/public/bg.png.mjs { IMAGE => \"[project]/public/bg.png (static in ecmascript, tag client)\" } [app-rsc] (structured image object with data url, ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -39,11 +39,11 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$public$2f$bg$2e$png__$28$sta
 ;
 const __TURBOPACK__default__export__ = {
     src: __TURBOPACK__imported__module__$5b$project$5d2f$public$2f$bg$2e$png__$28$static__in__ecmascript$2c$__tag__client$29$__["default"],
-    width: 3000,
-    height: 2000,
+    width: 1280,
+    height: 640,
     blurWidth: 8,
-    blurHeight: 5,
-    blurDataURL: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAFCAYAAAB4ka1VAAAAsElEQVR42gGlAFr/AI6JfP+Jh3z/e3x1/2xxbf9cZmX/Tlxf/0RVW/89T1j/ALmtnP/Lvav/vK6d/5GKfv9sb2r/WmNk/11pav9PXWD/AERIR/9lZF//b2df/2lbUP9URz7/Ky0x/yAnLf8WHyb/AC85P/82P0X/P0FE/2ZYUP9nVEr/MzM3/yYtNf8cJS//ABQcJv8YICn/GSAp/xgeJ/8WHCX/Dxci/w0WIP8LFB//sZBNBWrPm7AAAAAASUVORK5CYII="
+    blurHeight: 4,
+    blurDataURL: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAECAIAAAA8r+mnAAAAb0lEQVR42gFkAJv/AAVv2AljwgxcswpbtA1gvyB31EyE1ktywAAjO185Mj1FNS5BODE/P0ZYVW18XXZ/TlsAZz4eZT4bRzAgPSggRSsWXDcTYzoVWTMUAGI7IVAxHSweGyYcMCwdIz0lFFAwEy8dECoaGpTZMkf2AAAAAElFTkSuQmCC"
 };
 }),
 "[project]/app/page.js [app-rsc] (ecmascript)", ((__turbopack_context__) => {
@@ -66,17 +66,14 @@ function Page() {
         className: "mt-24",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "absolute inset-0 -z-10 h-full",
+                className: "absolute inset-0 -z-10 h-full w-screen",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                     src: __TURBOPACK__imported__module__$5b$project$5d2f$public$2f$bg$2e$png$2e$mjs__$7b$__IMAGE__$3d3e$__$225b$project$5d2f$public$2f$bg$2e$png__$28$static__in__ecmascript$2c$__tag__client$2922$__$7d$__$5b$app$2d$rsc$5d$__$28$structured__image__object__with__data__url$2c$__ecmascript$29$__["default"],
                     fill: true,
-                    style: {
-                        objectFit: 'cover'
-                    },
                     placeholder: "blur",
-                    quality: 80,
-                    className: "object-cover object-top",
-                    alt: "Mountains and forests with two cabins"
+                    quality: 100,
+                    className: "object-top",
+                    alt: "Image of a cabin in the mountains"
                 }, void 0, false, {
                     fileName: "[project]/app/page.js",
                     lineNumber: 9,
@@ -92,25 +89,25 @@ function Page() {
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
                         className: "text-8xl text-primary-50 mb-10 tracking-tight font-normal",
-                        children: "Welcome to paradise."
+                        children: "Bienvenidos al paraíso"
                     }, void 0, false, {
                         fileName: "[project]/app/page.js",
-                        lineNumber: 23,
+                        lineNumber: 20,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         href: "/cabins",
-                        className: "bg-accent-500 px-8 py-6 text-primary-800 text-lg font-semibold hover:bg-accent-600 transition-all",
-                        children: "Explore luxury cabins"
+                        className: "bg-accent-500 px-8 py-6 text-primary-50 text-lg font-semibold hover:bg-accent-700 transition-all",
+                        children: "Explorar cabañas"
                     }, void 0, false, {
                         fileName: "[project]/app/page.js",
-                        lineNumber: 26,
+                        lineNumber: 23,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/app/page.js",
-                lineNumber: 22,
+                lineNumber: 19,
                 columnNumber: 7
             }, this)
         ]

@@ -32,21 +32,29 @@ export async function createBooking(bookingData, formData) {
   const session = await auth();
   if (!session) throw new Error("You must be logged in");
 
+  console.log("createBooking bookingData:", bookingData);
+  console.log("createBooking formData:", Object.fromEntries(formData.entries()));
+  console.log("session user:", session.user);
+
   const newBooking = {
     ...bookingData,
-    guest_id: session.user.guest_id,
-    num_guests: Number(formData.get("num_guests")),
-    observations: formData.get("observations").slice(0, 1000),
-    extrasPrice: 0,
-    total_price: bookingData.cabinPrice,
-    isPaid: false,
-    hasBreakfast: false,
+    start_date: bookingData.start_date.toISOString(),
+    end_date: bookingData.end_date.toISOString(),
+    guest_id: session.user.guestId,
+    num_guests: Number(formData.get("guests")),
+    observations: formData.get("observations")?.slice(0, 1000) ?? "",
+    extras_price: 0,
+    total_price: bookingData.cabin_price,
+    is_paid: false,
+    has_breakfast: false,
     status: "unconfirmed",
   };
 
+  console.log("New Booking to insert:", newBooking);
+
   const { error } = await supabaseAdmin.from("bookings").insert([newBooking]);
 
-  if (error) throw new Error("Booking could not be created");
+  if (error) throw new Error("No se ha podido crear la reserva, intentélo más tarde.");
 
   revalidatePath(`/cabins/${bookingData.cabin_id}`);
 
@@ -57,7 +65,7 @@ export async function deleteBooking(booking_id) {
   const session = await auth();
   if (!session) throw new Error("You must be logged in");
 
-  const guestBookings = await getBookings(session.user.guest_id);
+  const guestBookings = await getBookings(session.user.guestId);
   const guestbooking_ids = guestBookings.map((booking) => booking.id);
 
   if (!guestbooking_ids.includes(booking_id))
@@ -81,7 +89,7 @@ export async function updateBooking(formData) {
   if (!session) throw new Error("You must be logged in");
 
   // 2) Authorization
-  const guestBookings = await getBookings(session.user.guest_id);
+  const guestBookings = await getBookings(session.user.guestId);
   const guestbooking_ids = guestBookings.map((booking) => booking.id);
 
   if (!guestbooking_ids.includes(booking_id))

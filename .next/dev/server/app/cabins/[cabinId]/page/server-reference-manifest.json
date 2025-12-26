@@ -1,6 +1,6 @@
 {
   "node": {
-    "6044099f87fccecd4b8238624e357f299e7fa1ed41": {
+    "6071c585db6bbe7c377aa8cb55fb081e9905ebc90a": {
       "workers": {
         "app/cabins/[cabinId]/page": {
           "moduleId": "[project]/.next-internal/server/app/cabins/[cabinId]/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/_lib/actions.js [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",

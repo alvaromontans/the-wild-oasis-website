@@ -2,29 +2,29 @@
 
 /* ---------- THEME COLORS ---------- */
 @theme {
-  --color-primary-50: #e1e8ef;
-  --color-primary-100: #d4dee7;
-  --color-primary-200: #b7c7d7;
-  --color-primary-300: #99b0c7;
-  --color-primary-400: #7c99b6;
-  --color-primary-500: #5e82a6;
-  --color-primary-600: #4c6b8a;
-  --color-primary-700: #3c546c;
-  --color-primary-800: #2c3d4f;
-  --color-primary-900: #1b2631;
-  --color-primary-950: #141c24;
+  --color-primary-50: #f4f1ed;
+  --color-primary-100: #e0d5c7;
+  --color-primary-200: #c6b9a9;
+  --color-primary-300: #ad9f8d;
+  --color-primary-400: #948572;
+  --color-primary-500: #7c6c57;
+  --color-primary-600: #6b5d4b;
+  --color-primary-700: #5b4f40;
+  --color-primary-800: #4a4034;
+  --color-primary-900: #3a3229;
+  --color-primary-950: #2a241d;
 
-  --color-accent-50: #faf5f0;
-  --color-accent-100: #f4ece1;
-  --color-accent-200: #e8d6bf;
-  --color-accent-300: #ddc2a2;
-  --color-accent-400: #d2af84;
-  --color-accent-500: #c69963;
-  --color-accent-600: #b78343;
-  --color-accent-700: #926835;
-  --color-accent-800: #6c4d28;
-  --color-accent-900: #4b351b;
-  --color-accent-950: #382814;
+  --color-accent-50: #f6efe8;
+  --color-accent-100: #e3d1bd;
+  --color-accent-200: #c6a98b;
+  --color-accent-300: #a98a63;
+  --color-accent-400: #8c6f45;
+  --color-accent-500: #6f5429;
+  --color-accent-600: #59401f;
+  --color-accent-700: #4a331a;
+  --color-accent-800: #3b2915;
+  --color-accent-900: #2d1f10;
+  --color-accent-950: #1f160b;
 }
 
 /* ---------- COMPONENTS (spinners) ---------- */
@@ -49,6 +49,10 @@
     animation: rotate 1s infinite linear;
   }
 
+  .rdp-caption_label {
+    text-transform: capitalize !important;
+  }
+
   .rdp-day_button {
     display: inline-block !important;
     line-height: 50% !important;
@@ -57,8 +61,6 @@
   .rdp-range_middle .rdp-day_button {
     color: theme("colors.primary.900") !important;
   }
-
-  /* day_button: `inline-block leading-[50%]`*/
 
   @keyframes rotate {
     to {

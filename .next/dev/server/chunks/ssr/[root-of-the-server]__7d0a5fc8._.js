@@ -110,20 +110,19 @@ async function getGuest(email) {
     return data;
 }
 async function getBooking(id) {
-    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabase"].from("bookings").select("*").eq("id", id).single();
+    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("*").eq("id", id).single();
     if (error) {
         console.error(error);
         throw new Error("Booking could not get loaded");
     }
     return data;
 }
-async function getBookings(guest_id) {
-    if (!guest_id) {
-        throw new Error("No guest_id provided to getBookings()");
+async function getBookings(guestId) {
+    if (!guestId) {
+        throw new Error("No guestId provided to getBookings()");
     }
-    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guest_id).order("start_date");
+    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guestId).order("start_date");
     if (error) {
-        console.error(error);
         throw new Error("Bookings could not get loaded");
     }
     return data;
@@ -157,7 +156,7 @@ async function getSettings() {
 }
 async function getCountries() {
     try {
-        const res = await fetch("https://restcountries.com/v2/all?fields=name,flag");
+        const res = await fetch("https://restcountries.com/v3.1/all?fields=name,flag,cca3,translations");
         const countries = await res.json();
         return countries;
     } catch  {
@@ -259,7 +258,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$auth$2e$js__$
 async function Navigation() {
     const session = await (0, __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$auth$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["auth"])();
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
-        className: "z-10 text-xl",
+        className: "z-10 text-xl text-primary-100",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("ul", {
             className: "flex gap-16 items-center",
             children: [
@@ -267,7 +266,7 @@ async function Navigation() {
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         href: "/cabins",
                         className: "hover:text-accent-400 transition-colors",
-                        children: "Cabins"
+                        children: "Cabañas"
                     }, void 0, false, {
                         fileName: "[project]/app/_components/Navigation.js",
                         lineNumber: 11,
@@ -282,7 +281,7 @@ async function Navigation() {
                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         href: "/about",
                         className: "hover:text-accent-400 transition-colors",
-                        children: "About"
+                        children: "Sobre nosotros"
                     }, void 0, false, {
                         fileName: "[project]/app/_components/Navigation.js",
                         lineNumber: 19,
@@ -309,7 +308,7 @@ async function Navigation() {
                                 columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                children: "Guest area"
+                                children: session.user.name.split(" ").at(0)
                             }, void 0, false, {
                                 fileName: "[project]/app/_components/Navigation.js",
                                 lineNumber: 38,
@@ -323,7 +322,7 @@ async function Navigation() {
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$react$2d$server$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                         href: "/account",
                         className: "hover:text-accent-400 transition-colors",
-                        children: "Guest area"
+                        children: "Área de huéspedes"
                     }, void 0, false, {
                         fileName: "[project]/app/_components/Navigation.js",
                         lineNumber: 41,
@@ -526,14 +525,14 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_components$2f$Reserv
 ;
 const metadata = {
     title: {
-        template: "%s / The Wild Oasis",
+        template: "%s",
         default: "Welcome / The Wild Oasis"
     },
     description: "Luxurious cabin hotel, located in the heart of the Italian Dolomites, surrounded by beautiful mountains and dark forests"
 };
 function RootLayout({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("html", {
-        lang: "en",
+        lang: "es",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("body", {
             className: `${__TURBOPACK__imported__module__$5b$next$5d2f$internal$2f$font$2f$google$2f$josefin_sans_d98083d8$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"].className} antialiased bg-primary-950 text-primary-100 min-h-screen flex flex-col relative`,
             children: [

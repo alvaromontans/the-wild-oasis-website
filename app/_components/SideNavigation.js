@@ -11,19 +11,19 @@ import { usePathname } from "next/navigation";
 
 const navLinks = [
   {
-    name: "Home",
+    name: "Inicio",
     href: "/account",
-    icon: <HomeIcon className="h-5 w-5 text-primary-600" />,
+    icon: <HomeIcon className="h-5 w-5 text-primary-100" />,
   },
   {
-    name: "Reservations",
+    name: "Reservas",
     href: "/account/reservations",
-    icon: <CalendarDaysIcon className="h-5 w-5 text-primary-600" />,
+    icon: <CalendarDaysIcon className="h-5 w-5 text-primary-100" />,
   },
   {
-    name: "Guest profile",
+    name: "Perfil",
     href: "/account/profile",
-    icon: <UserIcon className="h-5 w-5 text-primary-600" />,
+    icon: <UserIcon className="h-5 w-5 text-primary-100" />,
   },
 ];
 
@@ -36,9 +36,8 @@ function SideNavigation() {
         {navLinks.map((link) => (
           <li key={link.name}>
             <Link
-              className={`py-3 px-5 hover:bg-primary-900 hover:text-primary-100 transition-colors flex items-center gap-4 font-semibold text-primary-200 ${
-                pathname === link.href ? "bg-primary-900" : ""
-              }`}
+              className={`py-3 px-5 hover:bg-primary-900 hover:text-primary-100 transition-colors flex items-center gap-4 font-semibold text-primary-200 ${pathname === link.href ? "bg-primary-900" : ""
+                }`}
               href={link.href}
             >
               {link.icon}

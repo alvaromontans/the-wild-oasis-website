@@ -131,20 +131,19 @@ async function getGuest(email) {
     return data;
 }
 async function getBooking(id) {
-    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabase"].from("bookings").select("*").eq("id", id).single();
+    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("*").eq("id", id).single();
     if (error) {
         console.error(error);
         throw new Error("Booking could not get loaded");
     }
     return data;
 }
-async function getBookings(guest_id) {
-    if (!guest_id) {
-        throw new Error("No guest_id provided to getBookings()");
+async function getBookings(guestId) {
+    if (!guestId) {
+        throw new Error("No guestId provided to getBookings()");
     }
-    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guest_id).order("start_date");
+    const { data, error, count } = await __TURBOPACK__imported__module__$5b$project$5d2f$app$2f$_lib$2f$supabase$2e$js__$5b$middleware$5d$__$28$ecmascript$29$__["supabaseAdmin"].from("bookings").select("id, created_at, start_date, end_date, num_nights, num_guests, total_price, guest_id, cabin_id, cabins(name, image)").eq("guest_id", guestId).order("start_date");
     if (error) {
-        console.error(error);
         throw new Error("Bookings could not get loaded");
     }
     return data;
@@ -178,7 +177,7 @@ async function getSettings() {
 }
 async function getCountries() {
     try {
-        const res = await fetch("https://restcountries.com/v2/all?fields=name,flag");
+        const res = await fetch("https://restcountries.com/v3.1/all?fields=name,flag,cca3,translations");
         const countries = await res.json();
         return countries;
     } catch  {

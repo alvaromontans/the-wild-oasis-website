@@ -3,21 +3,21 @@ import { updateBooking } from "@/app/_lib/actions";
 import { getBooking, getCabin } from "@/app/_lib/data-service";
 
 export default async function Page({ params }) {
-  const { booking_id } = params;
-  const { num_guests, observations, cabin_id } = await getBooking(booking_id);
+  const { bookingId } = await params;
+  const { num_guests, observations, cabin_id } = await getBooking(Number(bookingId));
   const { max_capacity } = await getCabin(cabin_id);
 
   return (
     <div>
       <h2 className="font-semibold text-2xl text-accent-400 mb-7">
-        Edit Reservation #{booking_id}
+        Edit Reservation #{bookingId}
       </h2>
 
       <form
         action={updateBooking}
         className="bg-primary-900 py-8 px-12 text-lg flex gap-6 flex-col"
       >
-        <input type="hidden" value={booking_id} name="booking_id" />
+        <input type="hidden" value={bookingId} name="booking_id" />
 
         <div className="space-y-2">
           <label htmlFor="num_guests">How many guests?</label>

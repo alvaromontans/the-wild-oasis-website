@@ -1,8 +1,5 @@
 {
   "app": {
-    "[project]/app/_not-found/page": [
-      "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
-    ],
     "[project]/app/about/page": [
       "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
     ],
@@ -19,9 +16,6 @@
       "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
     ],
     "[project]/app/cabins/page": [
-      "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
-    ],
-    "[project]/app/login/page": [
       "static/media/769a6a68ede5e496-s.p.2ec89ddc.woff2"
     ],
     "[project]/app/page": [
